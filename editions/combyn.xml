@@ -65,22 +65,22 @@
         <head rend="align-center bold">De vitae virtute et vitio. Sermo I.</head>
         
         <p xml:id="EP_c1_p1" n="1" corresp="#G_c1_p1.1">
-          <ref type="source"><choice><abbr>
+          <ref type="source">
             <choice>
-              <abbr>Matth.</abbr>
-              <expan>Evangelium secundum Matthaeum</expan>
-            </choice> 7.
-          </abbr><expan/></choice></ref>       
+              <abbr>Matth. 7.</abbr>
+              <expan>Evangelium secundum Matthaeum, caput VII.</expan>
+            </choice>
+          </ref>       
           ANGUSTA via et arcta quae ad vitam deducit.        
         </p>        
         
         <p xml:id="EP_c1_p2" n="2" corresp="#G_c1_p2.2">
-          <ref type="source"><choice><abbr>
+          <ref type="source">
             <choice>
               <abbr>Rom.</abbr>
               <expan>Rom.</expan>
             </choice> 12.
-          </abbr><expan/></choice></ref>
+          </ref>
           Noli vinci a malo, sed per bonum vince malum.
         </p>        
         
@@ -534,7 +534,7 @@
         </head>
         
         <p xml:id="EP_c2_p1" n="1" corresp="#G_c2_p1.1">
-          <ref type="source"><choice><abbr>Matth. 2.</abbr><expan/></choice></ref>
+          <ref type="source"><choice><abbr>Matth. 2.</abbr><expan>Evangelium secundum Matthaeum, caput II.</expan></choice></ref>
           Estote prudentes veluti serpentes, et simplices sicut columbae.
         </p>      
     
@@ -838,7 +838,7 @@
       <p xml:id="EP_c3_p1" n="1">
         
         
-        <ref type="source"><choice><abbr>Matth. 5.</abbr><expan/></choice></ref>
+        <ref type="source"><choice><abbr>Matth. 5.</abbr><expan>Evangelium secundum Matthaeum, caput V.</expan></choice></ref>
         
         Qui aspexerit mulierem ad concupiscendum eam, iam ei stuprum intulit in corde suo.
       
@@ -1250,7 +1250,7 @@
       <p xml:id="EP_c4_p1" n="1">
         
         
-        <ref type="source"><choice><abbr>Matth.16.</abbr><expan/></choice></ref>
+        <ref type="source"><choice><abbr>Matth. 16.</abbr><expan>Evangelium secundum Matthaeum, caput XVI.</expan></choice></ref>
         
         Si quis vult me sequi, abneget semetipsum, tollatque crucem suam, et me sequatur.
       
@@ -1500,7 +1500,7 @@
         <p xml:id="EP_c5_p1" n="1">
           
           
-          <ref type="source"><choice><abbr>Matth. 5.</abbr><expan/></choice></ref>
+          <ref type="source"><choice><abbr>Matth. 5.</abbr><expan>Evangelium secundum Matthaeum, caput V.</expan></choice></ref>
           
           Beati qui esuriunt et sitiunt iustitiam, quia ipsi saturabuntur.
         
@@ -2376,7 +2376,7 @@
         <p xml:id="EP_c7_p1" n="1">
           
           
-          <ref type="source"><choice><abbr>Matth. 6.</abbr><expan/></choice></ref>
+          <ref type="source"><choice><abbr>Matth. 6.</abbr><expan>Evangelium secundum Matthaeum, caput VI.</expan></choice></ref>
           
           Cavete ne beneficentiam vestram praestetis spectantibus hominibus, quo ab illis
           spectemini: sin secus, praemium nullum habituri estis.
@@ -2636,7 +2636,7 @@
       <p xml:id="EP_c8_p1" n="1">
           <ref type="source"><choice>
               <abbr>Lucae 14</abbr>
-              <expan/>
+              <expan>Evangelium secundum Lucam, caput XIV.</expan>
             </choice></ref> "Cum prandium aut coenam paras", inquit Dominus, "noli vocare tuos
           amicos, nec consanguineos, nec vicinos divites, ne et illi te vicissim vocent, atque sic
           mutuum reddatur beneficium". </p>
@@ -2970,7 +2970,7 @@
       <p xml:id="EP_c9_p1" n="1">
           <ref type="source"><choice>
               <abbr>Lucae 3.</abbr>
-              <expan/>
+              <expan>Evangelium secundum Lucam, caput III.</expan>
             </choice></ref> Rogabant eum et milites, dicentes: "Et nos quid faciemus?". Et dixit
           illis: "Neminem concutiatis, nec calumniemini, et contenti sitis stipendiis vestris". </p>
       
@@ -3390,7 +3390,7 @@
       <p xml:id="EP_c10_p1" n="1">
         
         
-        <ref type="source"><choice><abbr>Matth. 5.</abbr><expan/></choice></ref>
+        <ref type="source"><choice><abbr>Matth. 5.</abbr><expan>Evangelium secundum Matthaeum, caput V.</expan></choice></ref>
         
         Beati estis cum probris vos affecerint homines, et persequuti fuerint, et omne maledictum in vos iecerint mentientes propter me.
       
@@ -3712,7 +3712,7 @@
         <p xml:id="EP_c11_p1" n="1">
           
           
-          <ref type="source"><choice><abbr>Matth. 5.</abbr><expan/></choice></ref>
+          <ref type="source"><choice><abbr>Matth. 5.</abbr><expan>Evangelium secundum Matthaeum, caput V.</expan></choice></ref>
           
           Vae cum de vobis bene loquentur homines.
         
@@ -4016,8 +4016,8 @@
       <p xml:id="EP_c12_p1" n="1">
         
         
-        <ref type="source"><choice><abbr>Matth. 10. et</abbr><expan/></choice></ref>
-        <ref type="source"><choice><abbr>Lucae 18.</abbr><expan/></choice></ref>
+        <ref type="source"><choice><abbr>Matth. 10.</abbr><expan>Evangelium secundum Matthaeum, caput X.</expan></choice></ref>et
+        <ref type="source"><choice><abbr>Lucae 18.</abbr><expan>Evangelium secundum Lucam, caput XVIII.</expan></choice></ref>
         
         Facilius est camelum per foramen acus intrare, quam divitem in regnum coelorum.
       
@@ -4692,7 +4692,7 @@
         <p xml:id="EP_c13_p1" n="1">
           
           
-          <ref type="source"><choice><abbr>Matth. 6.</abbr><expan/></choice></ref>
+          <ref type="source"><choice><abbr>Matth. 6.</abbr><expan>Evangelium secundum Matthaeum, caput VI.</expan></choice></ref>
           
           Nolite, inquit dominus, soliciti esse animae vestrae, quid edatis, neque corpori quo induamini.
         
@@ -4920,7 +4920,7 @@
         <p xml:id="EP_c14_p1" n="1">
           
           
-          <ref type="source"><choice><abbr>Matthaei 6.</abbr><expan/></choice></ref>
+          <ref type="source"><choice><abbr>Matthaei 6.</abbr><expan>Evangelium secundum Matthaeum, caput VI.</expan></choice></ref>
           
           Precantes, ne sitis multiloqui, ut solent ethnici, qui existimant se in suo multiloquio exauditum
           iri: ne sitis igitur illis similes: scit enim pater vester quibus sit vobis opus, antequam ab
@@ -5146,7 +5146,7 @@
         <p xml:id="EP_c15_p1" n="1">
           
           
-          <ref type="source"><choice><abbr>Matth. 5.</abbr><expan/></choice></ref>
+          <ref type="source"><choice><abbr>Matth. 5.</abbr><expan>Evangelium secundum Matthaeum, caput V</expan></choice></ref>
           
           Vere dico vobis, quisquis fecerit et docuerit, is magnus vocabitur in regno coelorum.
         
@@ -5632,7 +5632,7 @@
       
         <p xml:id="EP_c17_p1" n="1">          
           
-          <ref type="source"><choice><abbr>Ioannis 7.</abbr><expan/></choice></ref>
+          <ref type="source"><choice><abbr>Ioannis 7.</abbr><expan>Evangelium secundum Ioannem, caput VII.</expan></choice></ref>
           
           Ascendit Iesus in templum, et docuit turbas: mirabantur autem Iudaei, dicentes: Quomodo hic literas novit, cum non didicerit?
           
@@ -6099,7 +6099,7 @@
         <p xml:id="EP_c18_p1" n="1">
           
           
-          <ref type="source"><choice><abbr>Lucae. 16.</abbr><expan/></choice></ref>
+          <ref type="source"><choice><abbr>Lucae. 16.</abbr><expan>Evangelium secundum Lucam, caput XVI.</expan></choice></ref>
           
           Recepisti tu tua bona in vita, et Lazarus similiter mala. Nunc vero hic consolationem habet, tu cruciaris.
           
@@ -6528,7 +6528,7 @@
         <p xml:id="EP_c19_p1" n="1">
           
           
-          <ref type="source"><choice><abbr>Matth. 19.</abbr><expan/></choice></ref>
+          <ref type="source"><choice><abbr>Matth. 19.</abbr><expan>Evangelium secundum Matthaeum, caput XIX.</expan></choice></ref>
           
           Quisquis temere fratri suo irascitur, obnoxius tenebitur iudicio.
         
@@ -6897,7 +6897,7 @@
       <p xml:id="EP_c20_p1" n="1">
         
         
-        <ref type="source"><choice><abbr>Matth. 12.</abbr><expan/></choice></ref>
+        <ref type="source"><choice><abbr>Matth. 12.</abbr><expan>Evangelium secundum Matthaeum, caput XII.</expan></choice></ref>
         
         Quodcunque verbum otiosum locuti fuerint homines, eius rationem in die iudicii sunt reddituri.
       
@@ -7203,7 +7203,7 @@
           <p xml:id="EP_c21_p1" n="1">
             
             
-            <ref type="source"><choice><abbr>Lucae. 10.</abbr><expan/></choice></ref>
+            <ref type="source"><choice><abbr>Lucae. 10.</abbr><expan>Evangelium secundum Lucam, caput X.</expan></choice></ref>
             
             Martha Martha angeris, et in multarum rerum perturbatione versaris: sed uno est opus. Maria bonam partem elegit, quae non auferetur ab ea.
             
@@ -7422,7 +7422,7 @@
         <p xml:id="EP_c22_p1" n="1">
           
           
-          <ref type="source"><choice><abbr>Lucae 12.</abbr><expan/></choice></ref>
+          <ref type="source"><choice><abbr>Lucae 12.</abbr><expan>Evangelium secundum Lucam, caput XII.</expan></choice></ref>
           
           Videte et cavete vobis ab avaritia, quia non in abundantia consistit cuiusquamvita.
         
@@ -7630,7 +7630,7 @@
       <p xml:id="EP_c23_p1" n="1">
         
         
-        <ref type="source"><choice><abbr>Matthaei 15.</abbr><expan/></choice></ref>
+        <ref type="source"><choice><abbr>Matthaei 15.</abbr><expan>Evangelium secundum Matthaeum, caput XV.</expan></choice></ref>
         
         Honora patrem et matrem, et proximum tuum tanquam teipsum ama.
       
@@ -7866,8 +7866,8 @@
         <p xml:id="EP_c24_p1" n="1">
           
           
-          <ref type="source"><choice><abbr>Matth. 26.</abbr><expan/></choice></ref>
-          <ref type="source"><choice><abbr>Marci 14.</abbr><expan/></choice></ref>
+          <ref type="source"><choice><abbr>Matth. 26.</abbr><expan>Evangelium secundum Matthaeum, caput XXVI.</expan></choice></ref>
+          <ref type="source"><choice><abbr>Marci 14.</abbr><expan>Evangelium secundum Marcum, caput XIV.</expan></choice></ref>
           
           Spiritus quidem promptus est, sed caro infirma.
         
@@ -8023,7 +8023,7 @@
       <p xml:id="EP_c25_p1" n="1">
         
         
-        <ref type="source"><choice><abbr>Lucae 9.</abbr><expan/></choice></ref>
+        <ref type="source"><choice><abbr>Lucae 9.</abbr><expan>Evangelium secundum Lucam, caput IX.</expan></choice></ref>
         
         Nemo missa manu ad aratrum et respiciens posteriora, aptus est ad regnum coelorum.
       
@@ -8391,7 +8391,7 @@
       <p xml:id="EP_c27_p1" n="1">
         
         
-        <ref type="source"><choice><abbr>Lucae 6.</abbr><expan/></choice></ref>
+        <ref type="source"><choice><abbr>Lucae 6.</abbr><expan>Evangelium secundum Lucam, caput VI.</expan></choice></ref>
         
         Vae qui expleti estis, quia esurietis: vae qui ridetis, quia lugebitis, et plorabitis.
       
@@ -8628,7 +8628,7 @@
         <p xml:id="EP_c28_p1" n="1">
           
           
-          <ref type="source"><choice><abbr>Matth.5.</abbr><expan/></choice></ref>
+          <ref type="source"><choice><abbr>Matth. 5.</abbr><expan>Evangelium secundum Matthaeum, caput V.</expan></choice></ref>
           
           Beati qui lugent, quia consolatione afficientur.
         
@@ -8806,16 +8806,16 @@
         <p xml:id="EP_c29_p1" n="1">
           
           
-          <ref type="source"><choice><abbr>Matth. 26.</abbr><expan/></choice></ref>
+          <ref type="source"><choice><abbr>Matth. 26.</abbr><expan>Evangelium secundum Matthaeum, caput XXVI.</expan></choice></ref>
           
           Cum venisset Iesus, discipulos suos dormientes reperit: erant enim oculi eorum
           
-          <ref type="source"><choice><abbr>Marci 14.</abbr><expan/></choice></ref>
+          <ref type="source"><choice><abbr>Marci 14.</abbr><expan>Evangelium secundum Marcum, caput XIV.</expan></choice></ref>
           
           gravati, quibus dixit: Siccine non potuistis unam horam mecum vigilare?
           (<note type="philological" resp="#CG" rend="italic">(Haec non leguntur in codicibus novi testamenti.)</note> quam
           
-          <ref type="source"><choice><abbr>Lucae 22.</abbr><expan/></choice></ref>
+          <ref type="source"><choice><abbr>Lucae 22.</abbr><expan>Evangelium secundum Lucam, caput XXII.</expan></choice></ref>
           
           vis ipsi spectaritis quam non dormiat ludas.) Vigilate igitur et precamini.
         
@@ -8933,7 +8933,7 @@
         <p xml:id="EP_c30_p1" n="1">
           
           
-          <ref type="source"><choice><abbr>Lucae 21.</abbr><expan/></choice></ref>
+          <ref type="source"><choice><abbr>Lucae 21.</abbr><expan>Evangelium secundum Lucam, caput XXI.</expan></choice></ref>
           
           Cavete ne quando corda vestra crapula et ebrietate graventur, et victus curis: et repente dies ille vobis ingruat.
           
@@ -9359,7 +9359,7 @@
       <p xml:id="EP_c32_p1" n="1">
         
         
-        <ref type="source"><choice><abbr>Ioannis 5.</abbr><expan/></choice></ref>
+        <ref type="source"><choice><abbr>Ioannis 5.</abbr><expan>Evangelium secundum Ioannem, caput V.</expan></choice></ref>
         
         Pater meus adhuc operatur, et ego operor.
       
@@ -9558,7 +9558,7 @@
         <p xml:id="EP_c33_p1" n="1">
           
           
-          <ref type="source"><choice><abbr>Matth.5.</abbr><expan/></choice></ref>
+          <ref type="source"><choice><abbr>Matth.5.</abbr><expan>Evangelium secundum Matthaeum, caput V.</expan></choice></ref>
           
           Dico vobis non esse omnino iurandum, neque per coelum, quia thronus est dei: neque
           per terram, quia subsellium pedum eius est.
@@ -9922,7 +9922,7 @@
       <p xml:id="EP_c35_p1" n="1">
         
         
-        <ref type="source"><choice><abbr>Ioannis 7.</abbr><expan/></choice></ref>
+        <ref type="source"><choice><abbr>Ioannis 7.</abbr><expan>Evangelium secundum Ioannem, caput VII.</expan></choice></ref>
         
         Qui facit veritatem, accedit ad lucem, ut eius manifesta sint opera, quod per deum sin facta.
       
@@ -10425,7 +10425,7 @@
         <p xml:id="EP_c37_p1" n="1">
           
           
-          <ref type="source"><choice><abbr>Lucae 10.</abbr><expan/></choice></ref>
+          <ref type="source"><choice><abbr>Lucae 10.</abbr><expan>Evangelium secundum Lucam, caput X.</expan></choice></ref>
           
           In quancunque domum ingressi fueritis, primum dicite, Pax huic domui: et si fuerit illic filius pacis, requiescet super eum pax vestra.
         
@@ -10569,7 +10569,7 @@
         <p xml:id="EP_c38_p1" n="1">
           
           
-          <ref type="source"><choice><abbr>Matth. 6.</abbr><expan/></choice></ref>
+          <ref type="source"><choice><abbr>Matth. 6.</abbr><expan>Evangelium secundum Matthaeum, caput VI.</expan></choice></ref>
           
           Intuemini in volucres coeli, quia non seminant, neque metunt: non colligunt in horrea sua, et pater vester coelestis alit illas.
         
@@ -10952,7 +10952,7 @@
       <p xml:id="EP_c40_p1" n="1">
         
         
-        <ref type="source"><choice><abbr>Matth. 5.</abbr><expan/></choice></ref>
+        <ref type="source"><choice><abbr>Matth. 5.</abbr><expan>Evangelium secundum Matthaeum, caput V.</expan></choice></ref>
         
         Audistis dictum esse: Oculum pro oculo, et dentem pro dente: ego vero dico vobis, non esse malo resistendum: sed quicunque tandem tibi in dextram malam incusserit alapam, ei et alteram obvertito.
       
@@ -11567,7 +11567,7 @@
         <p xml:id="EP_c43_p1" n="1">
           
           
-          <ref type="source"><choice><abbr>Matth.5.</abbr><expan/></choice></ref>
+          <ref type="source"><choice><abbr>Matth. 5.</abbr><expan>Evangelium secundum Matthaeum, caput V.</expan></choice></ref>
           
           Vae vobis cum benedixerint vobis homines: idem enim fecerunt pseudoprophe tis patres vestri.
           
@@ -11717,7 +11717,7 @@
         <p xml:id="EP_c44_p1" n="1">
           
           
-          <ref type="source"><choice><abbr>Matth. 6.</abbr><expan/></choice></ref>
+          <ref type="source"><choice><abbr>Matth. 6.</abbr><expan>Evangelium secundum Matthaeum, caput VI.</expan></choice></ref>
           
           Consyderate lilia agri, ut crescant: non laborant, neque nent. Ego illud affirmo ne Solomonem quidem in omni sua magnificentia, sic vestitum fuisse, ut unum ex istis.
           
@@ -11888,7 +11888,7 @@
         <p xml:id="EP_c45_p1" n="1">
           
           
-          <ref type="source"><choice><abbr>Lucae 21.</abbr><expan/></choice></ref>
+          <ref type="source"><choice><abbr>Lucae 21.</abbr><expan>Evangelium secundum Lucam, caput XXI.</expan></choice></ref>
           
           Futurum est ut filius hominis veniat in gloria patris sui cum angelis suis, et pro factis suis cuique reddet.
           
@@ -12015,7 +12015,7 @@
         <p xml:id="EP_c46_p1" n="1">
           
           
-          <ref type="source"><choice><abbr>Matth. 6.</abbr><expan/></choice></ref>
+          <ref type="source"><choice><abbr>Matth. 6.</abbr><expan>Evangelium secundum Matthaeum, caput VI.</expan></choice></ref>
           
           Quaerite regnum dei et gloriam eius, et haec omnia vobis accedent.
         
@@ -12166,7 +12166,7 @@
         <p xml:id="EP_c47_p1" n="1">
           
           
-          <ref type="source"><choice><abbr>Matth. 12.</abbr><expan/></choice></ref>
+          <ref type="source"><choice><abbr>Matth. 12.</abbr><expan>Evangelium secundum Matthaeum, caput XII.</expan></choice></ref>
           
           Dico autem vobis, quodcunque tandem verbum otiosum locuti fuerint homines, eius rationem reddituros esse: nam ex verbis tuis iustificaberis, et ex eisdem condemnaberis.
           
@@ -12444,7 +12444,7 @@
         <p xml:id="EP_c48_p1" n="1">
           
           
-          <ref type="source"><choice><abbr>Matth. 10.</abbr><expan/></choice></ref>
+          <ref type="source"><choice><abbr>Matth. 10.</abbr><expan>Evangelium secundum Matthaeum, caput X.</expan></choice></ref>
           
           Nonne duo passerculi minuto asse venduntur? et unus ex illis in terram non cadet sine patre vestro. Vestri vero etiam capilli capitis omnes numerati sunt.
           
@@ -12624,7 +12624,7 @@
       <p xml:id="EP_c49_p1" n="1">
         
         
-        <ref type="source"><choice><abbr>Lucae 14.</abbr><expan/></choice></ref>
+        <ref type="source"><choice><abbr>Lucae 14.</abbr><expan>Evangelium secundum Lucam, caput XIV.</expan></choice></ref>
         
         Quisquis se extulerit, deiicietur: et qui se demiserit, extolletur.
       
@@ -12745,8 +12745,8 @@
         <p xml:id="EP_c50_p1" n="1">
           
           
-          <ref type="source"><choice><abbr>Lucae 5.</abbr><expan/></choice></ref>
-          <ref type="source"><choice><abbr>Matth. 9.</abbr><expan/></choice></ref>
+          <ref type="source"><choice><abbr>Lucae 5.</abbr><expan>Evangelium secundum Lucam, caput V.</expan></choice></ref>
+          <ref type="source"><choice><abbr>Matth. 9.</abbr><expan>Evangelium secundum Matthaeum, caput IX.</expan></choice></ref>
           
           Non egent medico valentes, sed male habentes.
         
@@ -12901,11 +12901,11 @@
         <p xml:id="EP_c51_p1" n="1">
           
           
-          <ref type="source"><choice><abbr>Matth. 4.</abbr><expan/></choice></ref>
+          <ref type="source"><choice><abbr>Matth. 4.</abbr><expan>Evangelium secundum Matthaeum, caput IV.</expan></choice></ref>
           
           Amen dico vobis, si habueritis tantum fidei, quantum est granum sinapis, dicetis
           
-          <ref type="source"><choice><abbr>Lucae 17.</abbr><expan/></choice></ref>
+          <ref type="source"><choice><abbr>Lucae 17.</abbr><expan>Evangelium secundum Lucam, caput XVII.</expan></choice></ref>
           
           monti huic: Demigra hinc illuc, et demigrabit: nec quicquam erit, quod a vobis fieri non possit.
         
@@ -12995,7 +12995,7 @@
         <p xml:id="EP_c52_p1" n="1">
           
           
-          <ref type="source"><choice><abbr>Matth. 26.</abbr><expan/></choice></ref>
+          <ref type="source"><choice><abbr>Matth. 26.</abbr><expan>Evangelium secundum Matthaeum, caput XXVI.</expan></choice></ref>
           
           Hoc est corpus meum quod pro vobis traditum est: hoc facite in mei recordationem.
         
@@ -13143,7 +13143,7 @@
         <p xml:id="EP_c53_p1" n="1">
           
           
-          <ref type="source"><choice><abbr>Matth. 10.</abbr><expan/></choice></ref>
+          <ref type="source"><choice><abbr>Matth. 10.</abbr><expan>Evangelium secundum Matthaeum, caput X.</expan></choice></ref>
           
           Qui invenerit animam suam, perdet eam: et qui perdiderit eam mea causa, inveniet eam.
         
@@ -13315,7 +13315,7 @@
         <p xml:id="EP_c54_p1" n="1">
           
           
-          <ref type="source"><choice><abbr>Matth. 20.</abbr><expan/></choice></ref>
+          <ref type="source"><choice><abbr>Matth. 20.</abbr><expan>Evangelium secundum Matthaeum, caput XX.</expan></choice></ref>
           
           Cumque venissent primi arbitrati sunt se plura accepturos: et acceperunt et ipsi singuli denarium: quo accepto murmuraverunt contra patremfamilias, dicentes: Isti postremi unam horam opus fecerunt, et pares nobis eos fecisti, qui portavimus pondus diei, et aestum: at ille respondens uni ex illis, dixit: Amice, non facio tibi iniuriam: nonne denario mecum pepigisti? tolle quod tuum est, et abi. Volo enim huic postremo tantum dare, quantum tibi: an non licet mihi de meo quod velim facere? an oculus tuus malus est, quod ego bonus sim?
           
@@ -13591,7 +13591,7 @@
           <p xml:id="EP_c55_p1" n="1">
             
             
-            <ref type="source"><choice><abbr>Lucae 12.</abbr><expan/></choice></ref>
+            <ref type="source"><choice><abbr>Lucae 12.</abbr><expan>Evangelium secundum Lucam, caput XII.</expan></choice></ref>
             
             Ille servus qui cognita domini voluntate non eam sequitur, multis plagis caedetur: qui autem non norit, paucis.
             
@@ -13785,11 +13785,11 @@
         <p xml:id="EP_c56_p1" n="1">
           
           
-          <ref type="source"><choice><abbr>Matth. 7.</abbr><expan/></choice></ref>
+          <ref type="source"><choice><abbr>Matth. 7.</abbr><expan>Evangelium secundum Matthaeum, caput VII.</expan></choice></ref>
           
           Cur intueris festucam quae est in oculo fratris tui, trabem autem quae est in oculo
           
-          <ref type="source"><choice><abbr>Lucae 6.</abbr><expan/></choice></ref>
+          <ref type="source"><choice><abbr>Lucae 6.</abbr><expan>Evangelium secundum Lucam, caput VI.</expan></choice></ref>
           
           tuo, non animadvertis?
         
@@ -14013,7 +14013,7 @@
           <p xml:id="EP_c57_p1" n="1">
             
             
-            <ref type="source"><choice><abbr>Lucae 6.</abbr><expan/></choice></ref>
+            <ref type="source"><choice><abbr>Lucae 6.</abbr><expan>Evangelium secundum Lucam, caput VI.</expan></choice></ref>
             
             Benefacite et mutuum date, nihil inde sperantes, et erit merces vestra ampla, eritisque filii altissimi, quia ipse est benignus in ingratos et improbos.
             
@@ -14188,7 +14188,7 @@
         <p xml:id="EP_c58_p1" n="1">
           
           
-          <ref type="source"><choice><abbr>Ioannis 8.</abbr><expan/></choice></ref>
+          <ref type="source"><choice><abbr>Ioannis 8.</abbr><expan>Evangelium secundum Ioannem, caput VIII.</expan></choice></ref>
           
           Iudicium meum verum est, quia solus non sum, sed ego et is qui me misit: et in lege vestra scriptum est, duorum hominum testimonium verum esse.
           
@@ -14378,7 +14378,7 @@
       <p xml:id="EP_c59_p1" n="1">
         
         
-        <ref type="source"><choice><abbr>Matthaei 12.</abbr><expan/></choice></ref>
+        <ref type="source"><choice><abbr>Matthaei 12.</abbr><expan>Evangelium secundum Matthaeum, caput XII.</expan></choice></ref>
         
         Bonus homo de bono thesauro promit bona, et malus homo de malo promit mala.
       
@@ -14388,7 +14388,7 @@
       <p xml:id="EP_c59_p2" n="2">
         
         
-        <ref type="source"><choice><abbr>Lucae 6.</abbr><expan/></choice></ref>
+        <ref type="source"><choice><abbr>Lucae 6.</abbr><expan>Evangelium secundum Lucam, caput VI.</expan></choice></ref>
         <ref type="source"><choice><abbr>2. Cor. 10.</abbr><expan/></choice></ref>       
         
         Arma enim militiae nostrae non carnalia sunt, sed per deum potentia ad demo<!--pb n="253" xml:id="p253" facs="253.jpg"/-->litionem
@@ -14542,7 +14542,7 @@
         <p xml:id="EP_c60_p1" n="1">
           
           
-          <ref type="source"><choice><abbr>Matth. 7.</abbr><expan/></choice></ref>
+          <ref type="source"><choice><abbr>Matth. 7.</abbr><expan>Evangelium secundum Matthaeum, caput VII.</expan></choice></ref>
           
           Quicunque audit hos meos sermones, nec eos exequitur, similis existimabitur
           stulto.
@@ -14697,7 +14697,7 @@
           <p xml:id="EP_c61_p1" n="1">
             
             
-            <ref type="source"><choice><abbr>Lucae 15.</abbr><expan/></choice></ref>
+            <ref type="source"><choice><abbr>Lucae 15.</abbr><expan>Evangelium secundum Lucam, caput XV.</expan></choice></ref>
             
             Et post paucos dies collectis omnibus iunior filius peregre profectus est in longinquam regionem, et bona sua luxuriose dissipavit.
             
@@ -15070,7 +15070,7 @@
         <p xml:id="EP_c63_p1" n="1">
           
           
-          <ref type="source"><choice><abbr>Ioannis 3.</abbr><expan/></choice></ref>
+          <ref type="source"><choice><abbr>Ioannis 3.</abbr><expan>Evangelium secundum Ioannem, caput III.</expan></choice></ref>
           
           Quod natum est ex carne, caro est, et natum ex spiritu, spiritus est.
           
@@ -15276,7 +15276,7 @@
         <p xml:id="EP_c64_p1" n="1">
           
           
-          <ref type="source"><choice><abbr>Lucae 6.</abbr><expan/></choice></ref>
+          <ref type="source"><choice><abbr>Lucae 6.</abbr><expan>Evangelium secundum Lucam, caput VI.</expan></choice></ref>
           
           Vae vobis qui ridetis: quia lugebitis et plorabitis.
         
@@ -15391,7 +15391,7 @@
           <p xml:id="EP_c65_p1" n="1">
             
             
-            <ref type="source"><choice><abbr>Matth. 27.</abbr><expan/></choice></ref>
+            <ref type="source"><choice><abbr>Matth. 27.</abbr><expan>Evangelium secundum Matthaeum, caput XXVII.</expan></choice></ref>
             
             Nihil tibi sit negotii cum iusto illo: quia multa hodie in somnis propter eum sum passa.
             
@@ -15511,11 +15511,11 @@
         <p xml:id="EP_c66_p1" n="1">
           
           
-          <ref type="source"><choice><abbr>Matth. 18.</abbr><expan/></choice></ref>
+          <ref type="source"><choice><abbr>Matth. 18.</abbr><expan>Evangelium secundum Matthaeum, caput XVIII.</expan></choice></ref>
           
           Amen dico vobis, nisi convertamini, et fiatis tanquam pueri, non ingrediemini in
           
-          <ref type="source"><choice><abbr>Lucae 9.</abbr><expan/></choice></ref>
+          <ref type="source"><choice><abbr>Lucae 9.</abbr><expan>Evangelium secundum Lucam, caput IX.</expan></choice></ref>
           
           regnum coelorum.
           
@@ -16010,7 +16010,7 @@
           <p xml:id="EP_c69_p1" n="1">
             
             
-            <ref type="source"><choice><abbr>Matth. 7.</abbr><expan/></choice></ref>
+            <ref type="source"><choice><abbr>Matth. 7.</abbr><expan>Evangelium secundum Matthaeum, caput VII.</expan></choice></ref>
             
             Intrate per angustam portam: quia lata et spatiosa est via, quae ad interitum ducit, multique eam ingrediuntur.
             
@@ -16123,7 +16123,7 @@
           
           Qui amat animam suam, perdet eam: et qui odit eam in hoc mundo, in vitam
           
-          <ref type="source"><choice><abbr>Lucae 9.</abbr><expan/></choice></ref>
+          <ref type="source"><choice><abbr>Lucae 9.</abbr><expan>Evangelium secundum Lucam, caput IX.</expan></choice></ref>
           
           servabit sempiternam.
         
@@ -16285,8 +16285,8 @@
         <p xml:id="EP_c71_p1" n="1">
           
           
-          <ref type="source"><choice><abbr>Lucae 21.</abbr><expan/></choice></ref>
-          <ref type="source"><choice><abbr>Marci 12.</abbr><expan/></choice></ref>
+          <ref type="source"><choice><abbr>Lucae 21.</abbr><expan>Evangelium secundum Lucam, caput XXI.</expan></choice></ref>
+          <ref type="source"><choice><abbr>Marci 12.</abbr><expan>Evangelium secundum Marcum, caput XII.</expan></choice></ref>
           
           Sublatis autem oculis vidit divites qui munera sua in gazophylacium mittebant: vidit etiam viduam pauperem duo minuta illuc iacientem, et dixit: Vere dico vobis,
           <!--pb n="263" xml:id="p263" facs="263.jpg"/-->vidua haec pauper plus omnibus immisit.
