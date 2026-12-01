@@ -3497,8 +3497,9 @@
       </p>
       
       
-      <p xml:id="EP_c10_p18" n="18">Hic cum quidam ad eum obtrectatoris sermonem referret, ac diceret: Me praesente ille
-        haec de te maledicta iaciebat: Nisi tu, inquit, libenter audisses, nunquam ille convitiatus esset.</p>
+      <p xml:id="EP_c10_p18" n="18">Hic cum quidam ad eum obtrectatoris sermonem referret, ac
+          diceret: "Me praesente ille haec de te maledicta iaciebat". "Nisi tu", inquit, "libenter
+          audisses, nunquam ille convitiatus esset".</p>
       
       
       <p xml:id="EP_c10_p19" n="19">
@@ -3512,17 +3513,16 @@
       
       
       <p xml:id="EP_c10_p20" n="20">
-        
-        
-        <ref type="source"><choice><abbr>Socratis.</abbr><expan/></choice></ref>
-        
-        Cum quidam ei dixisset: Quidam de te male loquitur: Verberet me etiam (inquit)
-        non praesentem.
-      
-      </p>
+          <ref type="source"><choice>
+              <abbr>Socratis.</abbr>
+              <expan/>
+            </choice></ref> Cum quidam ei dixisset: "Quidam de te male loquitur", "Verberet me
+          etiam". inquit, "non praesentem". </p>
       
       
-      <p xml:id="EP_c10_p21" n="21">Susurronem et calumniatorem ne recipito: non enim benevolentiae causa hoc facit: Et sicut aliorum secreta tibi enunciavit, sic et quae a te dicuntur, aliis exponet.</p>
+      <p xml:id="EP_c10_p21" n="21">Susurronem et calumniatorem ne recipito, non enim benevolentiae
+          causa hoc facit. Et sicut aliorum secreta tibi enunciavit, sic et quae a te dicuntur,
+          aliis exponet.</p>
       
       
       <p xml:id="EP_c10_p22" n="22">
@@ -3537,51 +3537,40 @@
       
       
       <p xml:id="EP_c10_p23" n="23">
-        
-        
-        <ref type="source"><choice><abbr>Demonactis.</abbr><expan/></choice></ref>
-        
-        Cum Sophista quidam eum accusaret, diceretque: Cur de me male loqueris? quia non
-        contemnis, inquit, male loquentes.
-      
-      </p>
+          <ref type="source"><choice>
+              <abbr>Demonactis.</abbr>
+              <expan/>
+            </choice></ref> Cum Sophista quidam eum accusaret, diceretque: "Cur de me male
+          loqueris?", "Quia non contemnis", inquit, "male loquentes". </p>
       
       
       <p xml:id="EP_c10_p24" n="24">
-        
-        
-        <ref type="source"><choice><abbr>Diogenes.</abbr><expan/></choice></ref>
-        
-        Cum a calvo quodam convitio afficeretur: Tibi contumeliam, inquit, non dico, sed
-        capillos tuos laudo, quod malam effugerint calvam.
-      
-      </p>
+          <ref type="source"><choice>
+              <abbr>Diogenes.</abbr>
+              <expan/>
+            </choice></ref> Cum a calvo quodam convitio afficeretur, "Tibi contumeliam", inquit,
+          "non dico, sed capillos tuos laudo, quod malam effugerint calvam". </p>
       
       
-      <p xml:id="EP_c10_p25" n="25">Cum proditor quidam ei malediceret: Gaudeo (inquit) me factum inimicum tuum:
-        non enim inimicis, sed amicis male facis.</p>
+      <p xml:id="EP_c10_p25" n="25">Cum proditor quidam ei malediceret, "Gaudeo", inquit, "me factum
+          inimicum tuum: non enim inimicis, sed amicis male facis".</p>
       
       
       <p xml:id="EP_c10_p26" n="26">
-        
-        
-        <ref type="source"><choice><abbr>Aristippi.</abbr><expan/></choice></ref>
-        
-        Aristippus cum contumelia a quodam afficeretur, secedebat: maledico autem persequente,
-        ac dicente: Fugis? Etiam, inquit: nam tum male dicendi potestatem habes, ego vero non audiendi.
-      
-      </p>
+          <ref type="source"><choice>
+              <abbr>Aristippi.</abbr>
+              <expan/>
+            </choice></ref> Aristippus cum contumelia a quodam afficeretur, secedebat. Maledico
+          autem persequente, ac dicente: "Fugis?", "Etiam", inquit, "nam tum male dicendi potestatem
+          habes, ego vero non audiendi". </p>
       
       
       <p xml:id="EP_c10_p27" n="27">
-        
-        
-        <ref type="source"><choice><abbr>Pelopidas.</abbr><expan/></choice></ref>
-        
-        Pelopidas, cum fortis quidam miles delatus esset ei, quod obloqueretur: Ego (inquit)
-        facta eius video, verba non audivi.
-      
-      </p>
+          <ref type="source"><choice>
+              <abbr>Pelopidas.</abbr>
+              <expan/>
+            </choice></ref> Pelopidas, cum fortis quidam miles delatus esset ei, quod obloqueretur,
+          "Ego", inquit, "facta eius video, verba non audivi". </p>
       
       
       <p xml:id="EP_c10_p28" n="28">
@@ -3590,23 +3579,21 @@
         <ref type="source"><choice><abbr>Philemonis.</abbr><expan/></choice></ref>
         
         Nihil neque suavius, neque musicae convenientius est,
-        <lb/>Quam posse convitiantem ferre.
+        <!--lb/-->quam posse convitiantem ferre.
       
       </p>
       
       
       <p xml:id="EP_c10_p29" n="29">Etenim in convitium facientem, si qui convitio afficitur
-        <lb/>Dissimulet, ipsum convitium redundat.</p>
+        <!--lb/-->dissimulet, ipsum convitium redundat.</p>
       
       
       <p xml:id="EP_c10_p30" n="30">
-        
-        
-        <ref type="source"><choice><abbr>Demosthenis.</abbr><expan/></choice></ref>
-        
-        Demosthenes, cum quidam ei convitium faceret: Non descendo (inquit) in certamen, in quo victus victore superior est.
-      
-      </p>
+          <ref type="source"><choice>
+              <abbr>Demosthenis.</abbr>
+              <expan/>
+            </choice></ref> Demosthenes, cum quidam ei convitium faceret:, "on descendo", inquit,
+          "in certamen, in quo victus victore superior est". </p>
       
       
       <p xml:id="EP_c10_p31" n="31">
@@ -3615,8 +3602,8 @@
         <ref type="source"><choice><abbr>Menandri.</abbr><expan/></choice></ref>
         
         Nihil est molestius calumnia:
-        <lb/>Peccatum enim quod alteri inest,
-        <lb/>Necesse est illum met qui calumniam patitur ceu proprium crimen suscipere.
+        <!--lb/-->peccatum enim quod alteri inest,
+        <!--lb/-->necesse est illum met qui calumniam patitur ceu proprium crimen suscipere.
       
       </p>
       
@@ -3627,20 +3614,19 @@
         <ref type="source"><choice><abbr>Eiusdem.</abbr><expan/></choice></ref>
         
         Qui calumniis cito credit,
-        <lb/>Aut ipse improbis est moribus,
-        <lb/>Aut omnino puerile ingenium habet.
+        <!--lb/-->aut ipse improbis est moribus,
+        <!--lb/-->aut omnino puerile ingenium habet.
       
       </p>
       
       
       <p xml:id="EP_c10_p33" n="33">
-        
-        
-        <ref type="source"><choice><abbr>Regini.</abbr><expan/></choice></ref>
-        
-        Multis iam maiora accidere mala a calumniatoribus, quam ab hostibus: multique maioribus et pluribus afficiuntur malis propter aurium infirmitatem, quam ab inimicorum insidiis.
-      
-      </p>
+          <ref type="source"><choice>
+              <abbr>Regini.</abbr>
+              <expan/>
+            </choice></ref> Multis iam maiora accidere mala a calumniatoribus, quam ab hostibus.
+          Multique maioribus et pluribus afficiuntur malis propter aurium infirmitatem, quam ab
+          inimicorum insidiis. </p>
       
       
       <p xml:id="EP_c10_p34" n="34">
@@ -3649,8 +3635,8 @@
         <ref type="source"><choice><abbr>Cleanthis.</abbr><expan/></choice></ref>
         
         Maleficentius calumnia nihil est:
-        <lb/>Clam enim quodam modo cum persuasum deceperit,
-        <lb/>Odium fingit adversus eum, qui omnino extra culpam est.
+        <!--lb/-->clam enim quodam modo cum persuasum deceperit,
+        <!--lb/-->odium fingit adversus eum, qui omnino extra culpam est.
       
       </p>
       
@@ -3666,17 +3652,15 @@
       
       
       <p xml:id="EP_c10_p36" n="36">
-        
-        
-        <ref type="source"><choice><abbr>Chrysippi.</abbr><expan/></choice></ref>
-        
-        Cum quidam ei diceret: Amicus clanculum te mordet, et convitiatur: Hominem,
-        inquit, ne arguito, quoniam idem palam facturus est.
-      
-      </p>
+          <ref type="source"><choice>
+              <abbr>Chrysippi.</abbr>
+              <expan/>
+            </choice></ref> Cum quidam ei diceret: "Amicus clanculum te mordet, et convitiatur",
+          "Hominem", inquit, "ne arguito, quoniam idem palam facturus est". </p>
       
       
-      <p xml:id="EP_c10_p37" n="37">Idem a quodam improbo multis affectus convitiis: Optime, inquit, fecisti, quod nihil eorum quae in te sunt praeterieris.</p>
+      <p xml:id="EP_c10_p37" n="37">Idem a quodam improbo multis affectus convitiis: "Optime",
+          inquit, "fecisti, quod nihil eorum quae in te sunt praeterieris".</p>
       
     
       <!--pb n="200" xml:id="p200" facs="200.jpg"/-->
