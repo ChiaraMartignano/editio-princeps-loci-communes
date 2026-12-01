@@ -3066,16 +3066,13 @@
       
       
       <p xml:id="EP_c9_p16" n="16">
-        
-        
-        <ref type="source"><choice><abbr>Philonis.</abbr><expan/></choice></ref>
-        
-        Deus nullius eget, rex solius dei. Imitare igitur eum qui nullius eget, et petentibus
-        misericordiam impertire, cum servis summo iure non agens, sed omnibus ea quae ad
-        vitam pertinent petentibus praebens. Multo enim praestat propter dignos etiam indignorum misereri,
-        quam dignos fraudare propter indignos.
-      
-      </p>
+          <ref type="source"><choice>
+              <abbr>Philonis.</abbr>
+              <expan/>
+            </choice></ref> Deus nullius eget, rex solius dei.<!--D maiuscola?--> Imitare igitur eum qui nullius eget,
+          et petentibus misericordiam impertire, cum servis summo iure non agens, sed omnibus ea
+          quae ad vitam pertinent petentibus praebens. Multo enim praestat propter dignos etiam
+          indignorum misereri, quam dignos fraudare propter indignos. </p>
       
       
       <p xml:id="EP_c9_p17" n="17">
@@ -3114,7 +3111,8 @@
       </p>
       
       
-      <p xml:id="EP_c9_p22" n="22">Magistratus adversus tempora rationem, adversus resistentes audaciam adhiberedebet, erga subiectos vero benevolentiam.</p>
+      <p xml:id="EP_c9_p22" n="22">Magistratus adversus tempora rationem, adversus resistentes
+          audaciam adhibere debet, erga subiectos vero benevolentiam.</p>
       
       
       <p xml:id="EP_c9_p23" n="23">Qui aliis imperaturus est, debet ipse sibi prius imperare.</p>
@@ -3142,8 +3140,8 @@
         <ref type="source"><choice><abbr>Euripidis.</abbr><expan/></choice></ref>
         
         O divitiae, et regnum, et ars artem
-        <lb/>Superans, in vita hac aemulatione plena
-        <lb/>Quanta vobiscum invidia latet?
+        <!--lb/-->Superans, in vita hac aemulatione plena
+        <!--lb/-->Quanta vobiscum invidia latet?
       
       </p>
       
@@ -3172,28 +3170,25 @@
       
       
       <p xml:id="EP_c9_p31" n="31">
-        
-        
-        <ref type="source"><choice><abbr>Alexander.</abbr><expan/></choice></ref>
-        
-        Cum pincerna phialam amisisset auream, eamque amissionem aegre ferret, id resciscens Alexander eum accersivit, ac dixit: Bono animo sis fili, ubi ubi est, nostra est.
+          <ref type="source"><choice>
+              <abbr>Alexander.</abbr>
+              <expan/>
+            </choice></ref> Cum pincerna phialam amisisset auream, eamque amissionem aegre ferret,
+          id resciscens Alexander eum accersivit, ac dixit: "Bono animo sis fili, ubi ubi est,
+          nostra est." </p>
       
-      </p>
       
-      
-      <p xml:id="EP_c9_p32" n="32">Idem interrogatus, quis esset rex optimus: Qui, inquit, amicos muneribus retinet,
-        et inimicos beneficiis ambit et reconciliat.</p>
+      <p xml:id="EP_c9_p32" n="32">Idem interrogatus, quis esset rex optimus, "Qui", inquit, "amicos
+          muneribus retinet, et inimicos beneficiis ambit et reconciliat".</p>
       
       
       <p xml:id="EP_c9_p33" n="33">
-        
-        
-        <ref type="source"><choice><abbr>Diogenes.</abbr><expan/></choice></ref>
-        
-        Rogatus quemadmodum in repub. potestate sit utendum: Sicut igne, inquit: neque
-        nimis prope accedendum, ne exuraris: neque nimis procul abeundum, ne rigeas.
-      
-      </p>
+          <ref type="source"><choice>
+              <abbr>Diogenes.</abbr>
+              <expan/>
+            </choice></ref> Rogatus quemadmodum in repub. potestate sit utendum, "Sicut igne",
+          inquit, "neque nimis prope accedendum, ne exuraris: neque nimis procul abeundum, ne
+          rigeas". </p>
       
       
       <p xml:id="EP_c9_p34" n="34">
@@ -3217,39 +3212,31 @@
       
       
       <p xml:id="EP_c9_p36" n="36">
-        
-        
-        <ref type="source"><choice><abbr>Agathonis.</abbr><expan/></choice></ref>
-        
-        Principem trium meminisse oportet: primum se hominibus imperare: alterum, ex
-        legibus imperari debere: tertium, se non semper imperaturum.
-      
-      </p>
+          <ref type="source"><choice>
+              <abbr>Agathonis.</abbr>
+              <expan/>
+            </choice></ref> Principem trium meminisse oportet: primum se hominibus imperare;
+          alterum, ex legibus imperari debere; tertium, se non semper imperaturum. </p>
       
       
       <p xml:id="EP_c9_p37" n="37">
-        
-        
-        <ref type="source"><choice><abbr>Antigoni.</abbr><expan/></choice></ref>
-        
-        Is cuidam vetulae ipsum beatum praedicanti: Si scires, inquit, o mater, quam multis malis
-        sit hic pannus refertus, diadema autem ostendebat, e stercore nolles tollere.
-      
-      </p>
+          <ref type="source"><choice>
+              <abbr>Antigoni.</abbr>
+              <expan/>
+            </choice></ref> Is cuidam vetulae ipsum beatum praedicanti, "Si scires", inquit, "o
+          mater, quam multis malis sit hic pannus refertus, diadema autem ostendebat, e stercore
+          nolles tollere". </p>
       
       
       <p xml:id="EP_c9_p38" n="38">Magistratum adeptus pravis ministris ne utitor: eorum enim quae illi peccarint, culpa in te transferetur.</p>
       
       
       <p xml:id="EP_c9_p39" n="39">
-        
-        
-        <ref type="source"><choice><abbr>Epaminondas.</abbr><expan/></choice></ref>
-        
-        Epaminondas Thebanus, cum magnum et pulchrum videret exercitum, duce carentem:
-        Quanta, inquit, belva caput nullum habet?
-      
-      </p>
+          <ref type="source"><choice>
+              <abbr>Epaminondas.</abbr>
+              <expan/>
+            </choice></ref> Epaminondas Thebanus, cum magnum et pulchrum videret exercitum, duce
+          carentem, "Quanta", inquit, "belva caput nullum habet?".</p>
       
       
       <p xml:id="EP_c9_p40" n="40">
@@ -3268,16 +3255,14 @@
       
       
       <p xml:id="EP_c9_p42" n="42">
-        
-        
-        <ref type="source"><choice><abbr>Epicteti.</abbr><expan/></choice></ref>
-        
-        Si recte familiam tuam cupis administrare, Lycurgum Spartanum imiteris. Ut enim
-        ille non moenibus civitatem sepsit, sed virtute cives obuallavit, et perpetuo
-        civitati libertatem retinuit: sic tu non magnam aulam circundato, et turres altas excitato, sed
-        cives benevolentia, fide, amicitia firmato: atque ita nihil in eam irrumpet nociturum,
-      
-      </p>
+          <ref type="source"><choice>
+              <abbr>Epicteti.</abbr>
+              <expan/>
+            </choice></ref> Si recte familiam tuam cupis administrare, Lycurgum Spartanum imiteris.
+          Ut enim ille non moenibus civitatem sepsit, sed virtute cives obuallavit, et perpetuo
+          civitati libertatem retinuit: sic tu non magnam aulam circundato, et turres altas
+          excitato, sed cives benevolentia, fide, amicitia firmato. Atque ita nihil in eam irrumpet
+          nociturum, </p>
       
     
       <!--pb n="198" xml:id="p198" facs="198.jpg"/-->
