@@ -4085,24 +4085,18 @@
           <ref type="source"><choice>
               <abbr>Chrysostomi.</abbr>
               <expan/>
-            </choice></ref> O quanta dignitas paupertatis est? dei fit persona <note
+            </choice></ref> O quanta dignitas paupertatis est? Dei fit persona <note
             type="translation" resp="#CG"><hi rend="italic">(vel dei sustinet personam)</hi></note>
           latet in paupertate Deus. Et pauper est qui manum protendit, sed Deus est qui recipit. </p>
       
       
       <p xml:id="EP_c12_p17" n="17">
-        
-        
-        <note type="translation" resp="#CG">
-          <w xml:lang="grc" corresp="#grcw15">φλεγμονή</w>.        
-        </note>
-        
-        Ut ex edacitate nascitur <w xml:id="grcw15">inflammatio</w>, ex inflammatione febris,
-        quam saepe mors consequitur: Sic et a rerum et divitiarum exuperatione amentia gignitur:
-        ut enim in corporibus inflammatio, sic et in animo amentia, deinde ex amentia cupiditas earum rerum,
-        quae non conveniunt, sequi solet.
-      
-      </p>
+          <note type="translation" resp="#CG">
+            <w xml:lang="grc" corresp="#grcw15">φλεγμονή</w>. </note> Ut ex edacitate nascitur <w
+            xml:id="grcw15">inflammatio</w>, ex inflammatione febris, quam saepe mors consequitur,
+          sic et a rerum et divitiarum exuperatione amentia gignitur. Ut enim in corporibus
+          inflammatio, sic et in animo amentia, deinde ex amentia cupiditas earum rerum, quae non
+          conveniunt, sequi solet. </p>
       
       
       <p xml:id="EP_c12_p18" n="18">
@@ -4136,15 +4130,12 @@
       
       
       <p xml:id="EP_c12_p23" n="23">
-        
-        
-        <ref type="source"><choice><abbr>Didymi.</abbr><expan/></choice></ref>
-        
-        Maiore et diligentiore cura foveto, quos virtutis et pietatis causa scis in paupertatem incidisse,
-        quam aliter paupertate pressos: praeterea magis curandi qui ex morbo
-        aut infortunio egentes sunt facti, quam qui ex maleficio aut luxu.
-      
-      </p>
+          <ref type="source"><choice>
+              <abbr>Didymi.</abbr>
+              <expan/>
+            </choice></ref> Maiore et diligentiore cura foveto, quos virtutis et pietatis causa scis
+          in paupertatem incidisse, quam aliter paupertate pressos. Praeterea magis curandi qui ex
+          morbo aut infortunio egentes sunt facti, quam qui ex maleficio aut luxu. </p>
       
       
       <p xml:id="EP_c12_p24" n="24">
@@ -4204,7 +4195,9 @@
         sed quod generoso sit animo.</p>
       
       
-      <p xml:id="EP_c12_p36" n="36">Contemne eos qui divitiis student, partis autem uti non possunt: Similiter enim eisaccidit, ut si quis egregium comparet equum, cum sit ipse equitandi imperitus.</p>
+      <p xml:id="EP_c12_p36" n="36">Contemne eos qui divitiis student, partis autem uti non possunt.
+          Similiter enim eis accidit, ut si quis egregium comparet equum, cum sit ipse equitandi
+          imperitus.</p>
       
       
       <p xml:id="EP_c12_p37" n="37">Magnanimos existimato, non eos qui maiora sibi assumunt, quam ut possint retinere et tueri: sed eos, qui mediocritatem sequentes, ea quae instituerunt, perficere possunt.</p>
@@ -4221,15 +4214,12 @@
       
       
       <p xml:id="EP_c12_p39" n="39">
-        
-        
-        <ref type="source"><choice><abbr>Democratis.</abbr><expan/></choice></ref>
-        
-        Omnibus inest quaedam perpetua divitiarum cupiditas: quae si non acquisitae fuerint,
-        vexant: sint erunt acquisitae, sollicitudine et cura torquent: amissae vero, dolores etiam
-        afferunt maximos.
-      
-      </p>
+          <ref type="source"><choice>
+              <abbr>Democratis.</abbr>
+              <expan/>
+            </choice></ref> Omnibus inest quaedam perpetua divitiarum cupiditas: quae si non
+          acquisitae fuerint, vexant; sint erunt acquisitae, sollicitudine et cura torquent; amissae
+          vero, dolores etiam afferunt maximos. </p>
       
     
       <!--pb n="203" xml:id="p203" facs="203.jpg"/-->
