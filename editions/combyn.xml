@@ -3869,13 +3869,11 @@
       
       
       <p xml:id="EP_c11_p25" n="25">
-        
-        
-        <ref type="source"><choice><abbr>Cratetis.</abbr><expan/></choice></ref>
-        
-        Adolescenti opulento multos adulatores perlicienti: Adolescens, doleo (inquit) tuam solitudinem.
-      
-      </p>
+          <ref type="source"><choice>
+              <abbr>Cratetis.</abbr>
+              <expan/>
+            </choice></ref> Adolescenti opulento multos adulatores perlicienti: "Adolescens, doleo",
+          inquit, "tuam solitudinem". </p>
       
       
       <p xml:id="EP_c11_p26" n="26">
@@ -3933,49 +3931,41 @@
       
       
       <p xml:id="EP_c11_p33" n="33">
-        
-        
-        <ref type="source"><choice><abbr>Philonis.</abbr><expan/></choice></ref>
-        
-        Cave fallaces adulatorum sermones: hebetantes enim animi rationes et consilia, rerum veritatem cerni non concedunt: aut enim laudant vituperatione digna, aut saepevituperant quae sunt omni laude maiora.
-      
-      </p>
+          <ref type="source"><choice>
+              <abbr>Philonis.</abbr>
+              <expan/>
+            </choice></ref> Cave fallaces adulatorum sermones: hebetantes enim animi rationes et
+          consilia, rerum veritatem cerni non concedunt. Aut enim laudant vituperatione digna, aut
+          saepe vituperant quae sunt omni laude maiora. </p>
       
       
       <p xml:id="EP_c11_p34" n="34">
-        
-        
-        <ref type="source"><choice><abbr>Sotionis ex lib. de Ira.</abbr><expan/></choice></ref>
-        
-        Delphini quousque undae subsunt, cum natatoribus natant, sed in siccum non se immittunt:
-        Eodem modo adulatores in serenitate manent: et qui amicos ad peregrinationem deducunt,
-        tantisper dum via levis et plana est commitantur: at ubi in asperam devenerint, discedunt.
-      
-      </p>
+          <ref type="source"><choice>
+              <abbr>Sotionis ex lib. de Ira.</abbr>
+              <expan/>
+            </choice></ref> Delphini quousque undae subsunt, cum natatoribus natant, sed in siccum
+          non se immittunt. Eodem modo adulatores in serenitate manent, et qui amicos ad
+          peregrinationem deducunt, tantisper dum via levis et plana est comitantur: at ubi in
+          asperam devenerint, discedunt. </p>
       
       
       <p xml:id="EP_c11_p35" n="35">
-        
-        
-        <ref type="source"><choice><abbr>Dionis Chrysostomi.</abbr><expan/></choice></ref>
-        
-        Omnium vitiorum turpissimum adulationem invenies licet. Primum enim laudem rem pulcherrimam et
-        iustissimam corrumpit, ut iam ne si vere quidem adhibita fuerit, fidem mereatur:
-        et quod indignissimum est omnium, virtutis praemia vitio donat, ut sceleratius facere
-        videantur quam qui nummos corrumpunt et adulterant. Hi enim suspectos reddunt
-        nummos, illi virtutis fidem labefactant.
-      
-      </p>
+          <ref type="source"><choice>
+              <abbr>Dionis Chrysostomi.</abbr>
+              <expan/>
+            </choice></ref> Omnium vitiorum turpissimum adulationem invenies licet. Primum enim
+          laudem rem pulcherrimam et iustissimam corrumpit, ut iam ne si vere quidem adhibita
+          fuerit, fidem mereatur. Et quod indignissimum est omnium, virtutis praemia vitio donat, ut
+          sceleratius facere videantur quam qui nummos corrumpunt et adulterant. Hi enim suspectos
+          reddunt nummos, illi virtutis fidem labefactant. </p>
       
       
       <p xml:id="EP_c11_p36" n="36">
-        
-        
-        <ref type="source"><choice><abbr>Phocionis.</abbr><expan/></choice></ref>
-        
-        Phocion Antipatro dicere solebat: Non potes me et amico et adulatore uti.
-      
-      </p>
+          <ref type="source"><choice>
+              <abbr>Phocionis.</abbr>
+              <expan/>
+            </choice></ref> Phocion Antipatro dicere solebat: "Non potes me et amico et adulatore
+          uti". </p>
         
         </div>
       <div type="chapter" n="12" xml:id="EP_c12" corresp="#G_c12">
@@ -4004,13 +3994,10 @@
       
       
       <p xml:id="EP_c12_p3" n="3">
-        
-        
-        <ref type="source"><choice><abbr>Iob 20.</abbr><expan/></choice></ref>
-        
-        Divitiae iniuria coacervatae euomentur.
-      
-      </p>
+          <ref type="source"><choice>
+              <abbr>Iob 20.</abbr>
+              <expan/>
+            </choice></ref> Divitiae iniuria coacervatae evomentur. </p>
       
       
       <p xml:id="EP_c12_p4" n="4">
@@ -4072,7 +4059,7 @@
         <ref type="source"><choice><abbr>Theologi.</abbr><expan/></choice></ref>
         
         Paupere nihil tutius.
-        <lb/>Ad deum inclinat, et solum eum intuetur.
+        <!--lb/-->Ad Deum inclinat, et solum eum intuetur.
       
       </p>
       
