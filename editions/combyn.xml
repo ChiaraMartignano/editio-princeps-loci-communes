@@ -3665,13 +3665,11 @@
     
       <!--pb n="200" xml:id="p200" facs="200.jpg"/-->
       <p xml:id="EP_c10_p38" n="38">
-        
-        
-        <ref type="source"><choice><abbr>Liciani.</abbr><expan/></choice></ref>
-        
-        Idem cum quidam narraret quosdam ipsi obloqui: Atqui ego, inquit, sic vitam degam, ut illis nemo sit crediturus.
-      
-      </p>
+          <ref type="source"><choice>
+              <abbr>Liciani.</abbr>
+              <expan/>
+            </choice></ref> Idem cum quidam narraret quosdam ipsi obloqui, "Atqui ego", inquit, "sic
+          vitam degam, ut illis nemo sit crediturus". </p>
       
       
       <p xml:id="EP_c10_p39" n="39">Quis non fateatur in omnibus rebus aequabilitatem, et nihil nimium et redundans,
@@ -3745,16 +3743,13 @@
         
         
         <p xml:id="EP_c11_p8" n="8">
-          
-          
-          <ref type="source"><choice><abbr>Theologi.</abbr><expan/></choice></ref>
-          
-          Si me vitiis obnoxium, optimum existimares, quid me facere oporteret? deterior ne
-          fierem, ut magis tibi placerem? non sic mihi velim consulere. Eadem ratione nec si ex
-          virtute viverem, et tu me labi et peccare putares, virtutis vitam mutarem. Non enim
-          tibi magis, quam mihimetipsi vivo.
-        
-        </p>
+          <ref type="source"><choice>
+              <abbr>Theologi.</abbr>
+              <expan/>
+            </choice></ref> Si me vitiis obnoxium, optimum existimares, quid me facere oporteret?
+          Deterior ne fierem, ut magis tibi placerem? Non sic mihi velim consulere. Eadem ratione
+          nec si ex virtute viverem, et tu me labi et peccare putares, virtutis vitam mutarem. Non
+          enim tibi magis, quam mihimetipsi vivo. </p>
         
         
         <p xml:id="EP_c11_p9" n="9">Est enim viri magnanimi amicorum magis libertatem admittere, quam inimicorum assentationem.</p>
@@ -3764,16 +3759,14 @@
         
         
         <p xml:id="EP_c11_p11" n="11">
-          
-          
-          <ref type="source"><choice><abbr>Chrysostomi.</abbr><expan/></choice></ref>
-          
-          Facta rerum in miseriam mutatione auferuntur adulatorum personae, histrionum
-          chorus patefit, et totius rei simulatio. Aperiuntur omnium ora dicentium, O impurum,
-          o sceleratum, o perquam sceleratum. An non heri adulabaris, et manus eius exosculabare?
-          personata erant omnia: venit tempus, et abieci personam, et voluntatem
-        
-        </p>
+          <ref type="source"><choice>
+              <abbr>Chrysostomi.</abbr>
+              <expan/>
+            </choice></ref> Facta rerum in miseriam mutatione auferuntur adulatorum personae,
+          histrionum chorus patefit, et totius rei simulatio. Aperiuntur omnium ora dicentium, "O
+          impurum, o sceleratum, o perquam sceleratum". An non heri adulabaris, et manus eius
+          exosculabare? Personata erant omnia: venit tempus, et abieci personam, et voluntatem
+          exposui.</p>
         
         
         <p xml:id="EP_c11_p12" n="12">
@@ -3846,7 +3839,8 @@
         </p>
         
         
-        <p xml:id="EP_c11_p22" n="22">Interrogatus quae bestia pessime morderet: Ex feris, inquit, sycophanta, ex cicuribus adulator.</p>
+        <p xml:id="EP_c11_p22" n="22">Interrogatus quae bestia pessime morderet, "Ex feris", inquit,
+          "sycophanta, ex cicuribus adulator".</p>
         
       
     
