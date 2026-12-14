@@ -328,7 +328,7 @@
       
       
         <p xml:id="EP_c1_p43" n="43" corresp="#G_c1_p52.49">Non est cum cane comparandus, immo ne cum asino quidem, timidus vir et imbellis,
-        divitiis et delit<!-- Modificare in c? -->iis diffluens.</p>
+        divitiis et delitiis diffluens.</p>
       
       
         <p xml:id="EP_c1_p44" n="44" corresp="#G_c1_p54.51">
@@ -512,7 +512,7 @@
       
         <p xml:id="EP_c1_p68" n="68" corresp="#G_c1_p80.76 #G_c1_p-.77">
           <ref type="source"><choice>
-              <abbr>Hittaci philosophi.</abbr>
+              <abbr><choice><sic>Hittaci</sic><corr>Pittaci</corr></choice> philosophi.</abbr>
               <expan/>
             </choice></ref> Bonos viros dei quandam partem habere Aristoteles dicit <!-- Discorso diretto o va bene così? -->. Dei enim est,
           quae velit, agere. Hominis autem, quae opus sunt, providere. </p>
@@ -3069,7 +3069,7 @@
           <ref type="source"><choice>
               <abbr>Philonis.</abbr>
               <expan/>
-            </choice></ref> Deus nullius eget, rex solius dei.<!--D maiuscola?--> Imitare igitur eum qui nullius eget,
+            </choice></ref> Deus nullius eget, rex solius Dei.<!--D maiuscola?--> Imitare igitur eum qui nullius eget,
           et petentibus misericordiam impertire, cum servis summo iure non agens, sed omnibus ea
           quae ad vitam pertinent petentibus praebens. Multo enim praestat propter dignos etiam
           indignorum misereri, quam dignos fraudare propter indignos. </p>
@@ -3971,7 +3971,7 @@
       <div type="chapter" n="12" xml:id="EP_c12" corresp="#G_c12">
       
       
-      <head rend="align-center bold">De divitiis, paupertate,<!-- Rimuovere la virgola? --> et avaritia. Sermo XII.</head>
+      <head rend="align-center bold">De divitiis, paupertate, et avaritia. Sermo XII.</head>
       
       
       <p xml:id="EP_c12_p1" n="1">
@@ -4238,8 +4238,8 @@
       <p xml:id="EP_c12_p44" n="44">Naturalis opulentia pane et aqua, et corporis tegumento non exquisito expletur contenta: supervacanea autem in animo perpetuum habet cupiditatis cruciatum.</p>
       
       
-      <p xml:id="EP_c12_p45" n="45">Idem interrogatus quemadmodum quis dives fieri possit: Si, inquit, cupiditatum
-        pauper erit.</p>
+      <p xml:id="EP_c12_p45" n="45">Idem interrogatus quemadmodum quis dives fieri possit: "Si",
+          inquit, "cupiditatum pauper erit".</p>
       
       
       <p xml:id="EP_c12_p46" n="46">Quantum est in natura, omnes sumus divites: sed quantum est in nobis, omnes pauperes sumus.</p>
@@ -4257,17 +4257,16 @@
       
       
       <p xml:id="EP_c12_p50" n="50">
-        
-        
-        <ref type="source"><choice><abbr>Diogenes.</abbr><expan/></choice></ref>
-        
-        Diogenes Cynicus ab aliquo rogatus cur aurum pallidum esset: Quia, inquit, multos habet insidiatores.
-      
-      </p>
+          <ref type="source"><choice>
+              <abbr>Diogenes.</abbr>
+              <expan/>
+            </choice></ref> Diogenes Cynicus ab aliquo rogatus cur aurum pallidum esset: "Quia",
+          inquit, "multos habet insidiatores". </p>
       
       
-      <p xml:id="EP_c12_p51" n="51">Idem Anaximenis servos conspicatus multa vasa ferentes, cuius ea essent interrogavit.
-        Cum autem illi Anaximenis esse respondissent: An non pudet eum, inquit, tammulta habere, cum seipsum non habeat?</p>
+      <p xml:id="EP_c12_p51" n="51">Idem Anaximenis servos conspicatus multa vasa ferentes, cuius ea
+          essent interrogavit. Cum autem illi Anaximenis esse respondissent: "An non pudet eum",
+          inquit, "tammulta habere, cum seipsum non habeat?".</p>
       
       
       <p xml:id="EP_c12_p52" n="52">
@@ -4288,7 +4287,8 @@
         de qua homines nihil accipiant, sed corvi et milui: quemadmodum ab illis scorta et adulatores.</p>
       
       
-      <p xml:id="EP_c12_p55" n="55">Idem interrogatus qui sint avari et pecuniae studiosi: Qui turpia, inquit, lucra venantur, et necessarios amicos contemnunt.</p>
+      <p xml:id="EP_c12_p55" n="55">Idem interrogatus qui sint avari et pecuniae studiosi: "Qui
+          turpia", inquit, "lucra venantur, et necessarios amicos contemnunt".</p>
       
       
       <p xml:id="EP_c12_p56" n="56">Avarorum divitiae, quemadmodum sol post occasum neminem viventium iuvant.</p>
@@ -4300,10 +4300,10 @@
         <ref type="source"><choice><abbr>Euripidis in Danae</abbr><expan/></choice></ref>
         
         O aurum pulcherrima felicitas hominibus.        
-        <lb/>Nam neque mater huiusmodi voluptate fruitur:
-        <lb/>Non tam liberi hominibus, neque liberis tam charus est pater.
-        <lb/>Quod si Venus tales habet oculorum radios,
-        <lb/>Non mirum est ipsam infinitos amores alere.
+        <!--lb/-->nam neque mater huiusmodi voluptate fruitur:
+        <!--lb/-->non tam liberi hominibus, neque liberis tam charus est pater.
+        <!--lb/-->Quod si Venus tales habet oculorum radios,
+        <!--lb/-->non mirum est ipsam infinitos amores alere.
       
       </p>
       
@@ -4332,13 +4332,11 @@
       
       
       <p xml:id="EP_c12_p62" n="62">
-        
-        
-        <ref type="source"><choice><abbr>Clitarchi.</abbr><expan/></choice></ref>
-        
-        Continentia pietatis est fundamentum: cupiditas habendi, avaritiae initium: ex avaritia autem et studio pecuniae nascitur iniustitia.
-      
-      </p>
+          <ref type="source"><choice>
+              <abbr>Clitarchi.</abbr>
+              <expan/>
+            </choice></ref> Continentia pietatis est fundamentum: cupiditas habendi, avaritiae
+          initium. Ex avaritia autem et studio pecuniae nascitur iniustitia. </p>
       
     
       <!--pb n="204" xml:id="p204" facs="204.jpg"/-->
