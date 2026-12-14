@@ -1482,11 +1482,11 @@
           Polyzelus visum admirabile ac supra hominem cum vidisset cernendi sensum amisit, caecusque
           factus octo et quadraginta interfecit. Callimachus multis transfossus hastis etiam mortuus
           stabat. Cynaegiro navem, quae Persas vehebat, retinenti manus abscissa est. Unde a
-          Pantelio haec scripta esse dicuntur:<lb/>"O inanem laborem et infectum bellum. <lb/>Regi
-          nostro quid dicemus ad illum reversi? <lb/>Cur me rex ad immortales bellatores misisti?
-          <lb/>Prosternimus, non cadunt: vulneramus, non metuunt. <lb/>Unus vir totum spoliavit
-          exercitum: et in medio <lb/>anhelus consistit ferreis in radicibus, <lb/>neque vult
-          cadere, et forsitan etiam naves ingredietur. <lb/>Fuge gubernator, cadaveris minas
+          Pantelio haec scripta esse dicuntur:<!--lb/-->"O inanem laborem et infectum bellum. <!--lb/-->Regi
+          nostro quid dicemus ad illum reversi? <!--lb/-->Cur me rex ad immortales bellatores misisti?
+          <!--lb/-->Prosternimus, non cadunt: vulneramus, non metuunt. <!--lb/-->Unus vir totum spoliavit
+          exercitum: et in medio <!--lb/-->anhelus consistit ferreis in radicibus, <!--lb/-->neque vult
+          cadere, et forsitan etiam naves ingredietur. <!--lb/-->Fuge gubernator, cadaveris minas
           effugiamus."</p>
       
       
@@ -4380,14 +4380,14 @@
       </p>
       
       
-      <p xml:id="EP_c12_p67" n="67">Beatus est ille, qui opes et mentem habet:
-        <lb/>Is enim honeste et ubi decet, eis utitur.</p>
+      <p xml:id="EP_c12_p67" n="67">Beatus est ille, qui opes et mentem habet: <!--lb/-->is enim
+          honeste et ubi decet, eis utitur.</p>
       
       
       <p xml:id="EP_c12_p68" n="68">Quisquis auro manum subiicit, etsi non fateatur, propositum habet malum.</p>
       
       
-      <p xml:id="EP_c12_p69" n="69">Nunquam eum felicem iudicavi,<lb/>Qui valde dives suis rebus frui non solet.</p>
+      <p xml:id="EP_c12_p69" n="69">Nunquam eum felicem iudicavi,<!--lb/--> qui valde dives suis rebus frui non solet.</p>
       
       
       <p xml:id="EP_c12_p70" n="70">
@@ -4400,7 +4400,8 @@
       </p>
       
       
-      <p xml:id="EP_c12_p71" n="71">Nulla est maior in vita calamitas paupertate.<lb/>Nam licet sis natura bonus, tamen ridiculus eris.</p>
+      <p xml:id="EP_c12_p71" n="71">Nulla est maior in vita calamitas paupertate.<!--lb/--> Nam
+          licet sis natura bonus, tamen ridiculus eris.</p>
       
       
       <p xml:id="EP_c12_p72" n="72">Praestat honeste pauperem esse, quam divitem inhoneste: illud enim misericordia,
@@ -4429,79 +4430,61 @@
       
       
       <p xml:id="EP_c12_p75" n="75">
-        
-        
-        <ref type="source"><choice><abbr>Bion.</abbr><expan/></choice></ref>
-        
-        Bion eos esse deridendos putabat, qui eius generis divitiis student quas fortuna largitur, illiber alitas servat, benignitas aufert.
-      
-      </p>
+          <ref type="source"><choice>
+              <abbr>Bion.</abbr>
+              <expan/>
+            </choice></ref> Bion eos esse deridendos putabat, qui eius generis divitiis student quas
+          fortuna largitur, illiberalitas servat, benignitas aufert. </p>
       
       
       <p xml:id="EP_c12_p76" n="76">
-        
-        
-        <ref type="source"><choice><abbr>Theognidis.</abbr><expan/></choice></ref>
-        
-        Non frustra te Plute colunt, venerantur et omnes.
-      
-      </p>
-      
-      
-      <p xml:id="EP_c12_p77" n="77">Namque tibi facile est, non leve ferre malum.</p>
+          <ref type="source"><choice>
+              <abbr>Theognidis.</abbr>
+              <expan/>
+            </choice></ref> Non frustra te Plute colunt, venerantur et omnes. <!--lb/-->
+        <choice><orig>Nanque</orig><reg>Namque</reg></choice> tibi
+          facile est, non leve ferre malum.</p>
       
       
-      <p xml:id="EP_c12_p78" n="78">Haud aveo dives fieri, nec multa requiro.</p>
+      <p xml:id="EP_c12_p77" n="77">Haud aveo dives fieri, nec multa requiro.
+        <!--lb/--> Absque malo paucis vivere sufficiet.</p>
       
       
-      <p xml:id="EP_c12_p79" n="79">Absque malo paucis vivere sufficiet.</p>
-      
-      
-      <p xml:id="EP_c12_p80" n="80">
+      <p xml:id="EP_c12_p78" n="78">
         
         
         <ref type="source"><choice><abbr>Luciani.</abbr><expan/></choice></ref>
         
         Editus in lucem nudus sum, nudus abibo.
+        <!--lb/-->Quid frustra sudo funera nuda videns?</p>
       
-      </p>
+      
+      <p xml:id="EP_c12_p79" n="79">
+          <ref type="source"><choice>
+              <abbr>Simonidis.</abbr>
+              <expan/>
+            </choice></ref> Simonides interrogatus utrum magis expetendum, divitiae an sapientia:
+          "Nescio", inquit, "video tamen sapientes divitum ianuas frequentare". </p>
       
       
-      <p xml:id="EP_c12_p81" n="81">Quid frustra sudo funera nuda videns?</p>
+      <p xml:id="EP_c12_p80" n="80">
+          <ref type="source"><choice>
+              <abbr>Aristidis.</abbr>
+              <expan/>
+            </choice></ref> Aristides cognomento iustus, cum quidam ei dives paupertatem exprobaret:
+          "Mihi", inquit, "paupertas nihil mali videndum praebebit, tibi autem divitiae turbas non
+          paucas". </p>
+      
+      
+      <p xml:id="EP_c12_p81" n="81">
+          <ref type="source"><choice>
+              <abbr>Hieronis.</abbr>
+              <expan/>
+            </choice></ref> Cum vituperaretur quod cum multos rhetoricari docuisset, ipse egeret:
+          "Atqui", inquit, "ditescere non docui eos, neque pecuniae studere". </p>
       
       
       <p xml:id="EP_c12_p82" n="82">
-        
-        
-        <ref type="source"><choice><abbr>Simonidis.</abbr><expan/></choice></ref>
-        
-        Simonides interrogatus utrum magis expetendum, divitiae an sapientia: Nescio,
-        inquit, video tamen sapientes divitum ianuas frequentare.
-      
-      </p>
-      
-      
-      <p xml:id="EP_c12_p83" n="83">
-        
-        
-        <ref type="source"><choice><abbr>Aristidis.</abbr><expan/></choice></ref>
-        
-        Aristides cognomento iustus, cum quidam ei dives paupertatem exprobaret: Mihi, inquit, paupertas nihil mali videndum praebebit, tibi autem divitiae turbas non paucas.
-      
-      </p>
-      
-      
-      <p xml:id="EP_c12_p84" n="84">
-        
-        
-        <ref type="source"><choice><abbr>Hieronis.</abbr><expan/></choice></ref>
-        
-        Cum vituperaretur quod cum multos rhetoricari docuisset, ipse egeret: Atqui, inquit, ditescere non docui eos, neque pecuniae studere.
-      
-      </p>
-      
-      
-      <p xml:id="EP_c12_p85" n="85">
         
         
         <ref type="source"><choice><abbr>Musonii.</abbr><expan/></choice></ref>
@@ -4513,7 +4496,7 @@
       </p>
       
       
-      <p xml:id="EP_c12_p86" n="86">
+      <p xml:id="EP_c12_p83" n="83">
         
         
         <ref type="source"><choice><abbr>Xenophontis philosophi.</abbr><expan/></choice></ref>
@@ -4523,13 +4506,13 @@
       </p>
       
       
-      <p xml:id="EP_c12_p87" n="87">Multorum malorum tegumentum est opulentia.</p>
+      <p xml:id="EP_c12_p84" n="84">Multorum malorum tegumentum est opulentia.</p>
       
       
-      <p xml:id="EP_c12_p88" n="88">Idem divitem et indoctum sordes inargentatas esse dicebat.</p>
+      <p xml:id="EP_c12_p85" n="85">Idem divitem et indoctum sordes inargentatas esse dicebat.</p>
       
       
-      <p xml:id="EP_c12_p89" n="89">
+      <p xml:id="EP_c12_p86" n="86">
         
         
         <ref type="source"><choice><abbr>Philistionis.</abbr><expan/></choice></ref>
@@ -4539,7 +4522,7 @@
       </p>
       
       
-      <p xml:id="EP_c12_p90" n="90">
+      <p xml:id="EP_c12_p87" n="87">
         
         
         <ref type="source"><choice><abbr>Demonactis.</abbr><expan/></choice></ref>
@@ -4550,37 +4533,31 @@
       </p>
       
       
-      <p xml:id="EP_c12_p91" n="91">
-        
-        
-        <ref type="source"><choice><abbr>Ex Aristip. sententiis.</abbr><expan/></choice></ref>
-        
-        Non ut calceamentum maius inutile est, sic et possessio maior: illud enim dum utimur, impedimento est: hac autem vel tota uti licet tempestive.
-      
-      </p>
+      <p xml:id="EP_c12_p88" n="88">
+          <ref type="source"><choice>
+              <abbr>Ex Aristip. sententiis.</abbr>
+              <expan/>
+            </choice></ref> Non ut calceamentum maius inutile est, sic et possessio maior: illud
+          enim dum utimur, impedimento est; hac autem vel tota uti licet tempestive. </p>
       
     
       <!--pb n="205" xml:id="p205" facs="205.jpg"/-->
-      <p xml:id="EP_c12_p92" n="92">
+      <p xml:id="EP_c12_p89" n="89">
         <ref type="source"><choice><abbr>Demosthenis.</abbr><expan/></choice></ref>        
         Demosthenes cum animadvertisset avarum quendam efferri: Iste, inquit, cum vitam non vitalem vixerit, aliis vitam reliquit.        
         <note type="translation" resp="#CG"><hi rend="italic">(Bios, Graecis et vitam et victum significat.)</hi></note>      
       </p>
       
       
-      <p xml:id="EP_c12_p93" n="93">Damnum lucro turpi magis expetendum: illud enim semel molestum erit, hoc vero semper.</p>
+      <p xml:id="EP_c12_p90" n="90">Damnum lucro turpi magis expetendum: illud enim semel molestum erit, hoc vero semper.</p>
       
       
-      <p xml:id="EP_c12_p94" n="94">
+      <p xml:id="EP_c12_p91" n="91">
         <ref type="source"><choice><abbr>Democriti, alias Theocriti.</abbr><expan/></choice></ref>
         Divitum multos dicebat esse procuratores, non autem pecuniarum dominos.</p>
       
       
-      <p xml:id="EP_c12_p95" n="95">
-        
-        
-        
-        
+      <p xml:id="EP_c12_p92" n="92">        
         <ref type="source"><choice><abbr>Platonis.</abbr><expan/></choice></ref>
         Qui corpus curat, is non rem suam, sed seipsum curat: qui autem pecunias, neque        
         se ipse nec sua curat, sed quam longissime a suis abest.
@@ -4588,19 +4565,19 @@
       </p>
       
       
-      <p xml:id="EP_c12_p96" n="96">
+      <p xml:id="EP_c12_p93" n="93">
         
         
         <ref type="source"><choice><abbr>Diphili.</abbr><expan/></choice></ref>
         
         Si nemo acciperet, nullus improbus esset:
-        <lb/>Avaritia hoc est, quando ius et aequitatem
-        <lb/>Spectare desistens, lucri perpetuo servus es.
+        <!--lb/-->Avaritia hoc est, quando ius et aequitatem
+        <!--lb/-->Spectare desistens, lucri perpetuo servus es.
       
       </p>
       
       
-      <p xml:id="EP_c12_p97" n="97">
+      <p xml:id="EP_c12_p94" n="94">
         
         
         <ref type="source"><choice><abbr>Anacreontis.</abbr><expan/></choice></ref>
@@ -4611,7 +4588,7 @@
       </p>
       
       
-      <p xml:id="EP_c12_p98" n="98">
+      <p xml:id="EP_c12_p95" n="95">
         
         
         <ref type="source"><choice><abbr>Isocratis.</abbr><expan/></choice></ref>
@@ -5520,7 +5497,7 @@
         <ref type="source"><choice><abbr>Euripidis.</abbr><expan/></choice></ref>
         
         Omnes sumus ad monendum docti,
-        <lb/>Ipsi vero cum delinquimus non sentimus.
+        <!--lb/-->Ipsi vero cum delinquimus non sentimus.
       
       </p>
       
@@ -5903,7 +5880,7 @@
       
     
       <!--pb n="212" xml:id="p212" facs="212.jpg"/-->
-      <p xml:id="EP_c17_p45" n="45">In dolendo condolescere discito.<lb/>Nam et tibi alius condolescet, qui aliquando doluerit.</p>
+      <p xml:id="EP_c17_p45" n="45">In dolendo condolescere discito.<!--lb/-->Nam et tibi alius condolescet, qui aliquando doluerit.</p>
       
       
       <p xml:id="EP_c17_p46" n="46">Seria meditator, nec pudeat, si quid adulta aetate discas.</p>
@@ -5994,8 +5971,8 @@
       
       
       <p xml:id="EP_c17_p62" n="62">Idem cum a Demetrio direpta urbe sic rogaretur, Num quid tuarum rerum tibi ablatum est Stilpo? Nihil, inquit.
-        <lb/>Non armenta mihi quisquam mea abegit, equosue.
-        <lb/>Et alioqui nullum vidi militem qui virtutem humeris sublatam auferret.</p>
+        <!--lb/-->Non armenta mihi quisquam mea abegit, equosue.
+        <!--lb/-->Et alioqui nullum vidi militem qui virtutem humeris sublatam auferret.</p>
       
       
       <p xml:id="EP_c17_p63" n="63">
@@ -6286,10 +6263,10 @@
         <ref type="source"><choice><abbr>Alexandri.</abbr><expan/></choice></ref>
         
         Alexander rex Diogenem in dolio dormientem conspicatus: Odolium, inquit, sapientiae plenum. Philosophus autem cum surrexisset: O maxime rex, inquit,
-        <lb/>Malo fortunae stillam, quam sapientiae dolium.
-        <lb/>Cui quidam ex sapientiae studiosis respondit:
-        <lb/>Pluris mihi est sapientiae gutta, quam fortunae pelagus.
-        <lb/>Sapientia enim absente infelix est animus.
+        <!--lb/-->Malo fortunae stillam, quam sapientiae dolium.
+        <!--lb/-->Cui quidam ex sapientiae studiosis respondit:
+        <!--lb/-->Pluris mihi est sapientiae gutta, quam fortunae pelagus.
+        <!--lb/-->Sapientia enim absente infelix est animus.
       
       </p>
       
@@ -6435,7 +6412,7 @@
         <ref type="source"><choice><abbr>Philistionis.</abbr><expan/></choice></ref>
         
         Calamitates nostrae, calamitatibus solvuntur,
-        <lb/>Dum aliena mala nostris solatio sunt.
+        <!--lb/-->Dum aliena mala nostris solatio sunt.
       
       </p>
       
@@ -6446,7 +6423,7 @@
         <ref type="source"><choice><abbr>Euripidis.</abbr><expan/></choice></ref>
         
         In malis, amicis benefaciendum est.
-        <lb/>Cum enim fortuna favet, quid est opus amico?
+        <!--lb/-->Cum enim fortuna favet, quid est opus amico?
       
       </p>
       
@@ -6653,7 +6630,7 @@
         <ref type="source"><choice><abbr>Eveni.</abbr><expan/></choice></ref>
         
         Prodidit ira viri mentem, quae saepe lateret,
-        <lb/>Insano et gravior tecta furore foret.
+        <!--lb/-->Insano et gravior tecta furore foret.
       
       </p>
       
@@ -6664,7 +6641,7 @@
         <ref type="source"><choice><abbr>Philemonis.</abbr><expan/></choice></ref>
         
         Furimus omnes cum irascimur.
-        <lb/>Nam se tenere in ira magni est laboris.
+        <!--lb/-->Nam se tenere in ira magni est laboris.
       
       </p>
       
@@ -6676,9 +6653,9 @@
         <ref type="source"><choice><abbr>Euripidis.</abbr><expan/></choice></ref>
         
         Pudor mortalibus utilior est quam ira.
-        <lb/>Quemadmodum autem corpus nostrum mortale est,
-        <lb/>Sic convenit iram non habere
-        <lb/>Immortalem, eum qui temperantia uti noverit.
+        <!--lb/-->Quemadmodum autem corpus nostrum mortale est,
+        <!--lb/-->Sic convenit iram non habere
+        <!--lb/-->Immortalem, eum qui temperantia uti noverit.
       
       </p>
       
@@ -6775,7 +6752,7 @@
         <ref type="source"><choice><abbr>Menandri.</abbr><expan/></choice></ref>
         
         Vir improbus clementis speciem gerens,
-        <lb/>Occultus est <note type="translation" resp="#CG">
+        <!--lb/-->Occultus est <note type="translation" resp="#CG">
           <w xml:lang="grc" corresp="#">τοῖς</w> <w xml:lang="grc" corresp="#grcw28">πλησίον</w>
         </note> <w xml:id="grcw28">vicinis</w> laqueus.
       
@@ -6786,14 +6763,14 @@
         
         
         Irae nullum est ut apparet remedium,
-        <lb/>Nisi bene composita amici oratio.
+        <!--lb/-->Nisi bene composita amici oratio.
       
       </p>
       
       
       <p xml:id="EP_c19_p38" n="38">Etiamsi vehementer doleas, nihil tamen
-        <lb/>Irritatus agas temere: nam in perturbationibus
-        <lb/>Iram vincere, maxime sapientis est.</p>
+        <!--lb/-->Irritatus agas temere: nam in perturbationibus
+        <!--lb/-->Iram vincere, maxime sapientis est.</p>
       
       
       <p xml:id="EP_c19_p39" n="39">
@@ -7012,8 +6989,8 @@
         <ref type="source"><choice><abbr>Charetis.</abbr><expan/></choice></ref>
         
         Linguam continere ubique et maxime studeto:
-        <lb/>Quia cum seni tum iuveni laudem affert
-        <lb/>Lingua tempestivo praedita silentio.
+        <!--lb/-->Quia cum seni tum iuveni laudem affert
+        <!--lb/-->Lingua tempestivo praedita silentio.
       
       </p>
       
@@ -7044,9 +7021,9 @@
         <ref type="source"><choice><abbr>Sophoclis.</abbr><expan/></choice></ref>
         
         Si quis in furto deprehensus fuerit manifesto,
-        <lb/>Ei necessario silendum est, etiam si linguam habeat exercitatam.
-        <lb/>Pudor enim in malis nihil prodest,
-        <lb/>Quod silentium sit loquenti auxilio.
+        <!--lb/-->Ei necessario silendum est, etiam si linguam habeat exercitatam.
+        <!--lb/-->Pudor enim in malis nihil prodest,
+        <!--lb/-->Quod silentium sit loquenti auxilio.
       
       </p>
       
@@ -7067,9 +7044,9 @@
         <ref type="source"><choice><abbr>Alexandri.</abbr><expan/></choice></ref>
         
         Qui verba quasi depositum accepta
-        <lb/>Enunciat, iniustus est, aut valde impotens:
-        <lb/>Ille quidem ob quaestum iniustus, hic vero sine quaestu
-        <lb/>Incontinens: aeque autem malus uterque est.
+        <!--lb/-->Enunciat, iniustus est, aut valde impotens:
+        <!--lb/-->Ille quidem ob quaestum iniustus, hic vero sine quaestu
+        <!--lb/-->Incontinens: aeque autem malus uterque est.
       
       </p>
       
@@ -7522,8 +7499,8 @@
         <ref type="source"><choice><abbr>Menandri.</abbr><expan/></choice></ref>
         
         Avaritia malum dat saepe hominibus magnum:
-        <lb/>Qui enim volunt vicinorum bona addere suis, victi saepe
-        <lb/>Et excidentes spe, sua adiungunt alienis.
+        <!--lb/-->Qui enim volunt vicinorum bona addere suis, victi saepe
+        <!--lb/-->Et excidentes spe, sua adiungunt alienis.
       
       </p>
       
@@ -7547,8 +7524,8 @@
         <ref type="source"><choice><abbr>Philemonis.</abbr><expan/></choice></ref>
         
         Si quae habemus, iis ne utimur quidem,
-        <lb/>Et quae non habemus, ea quaerimus:
-        <lb/>His per fortunam, illis autem per nosmetipsos privabimur.
+        <!--lb/-->Et quae non habemus, ea quaerimus:
+        <!--lb/-->His per fortunam, illis autem per nosmetipsos privabimur.
       
       </p>
       
@@ -7559,9 +7536,9 @@
         <ref type="source"><choice><abbr>Euripidis.</abbr><expan/></choice></ref>
         
         Si quis beatus possidens magnas opes,
-        <lb/>Bonis tamen non audeat frui suis:
-        <lb/>Hunc iure felicem vocare non licet.
-        <lb/>At iure custodem beatum dixeris.
+        <!--lb/-->Bonis tamen non audeat frui suis:
+        <!--lb/-->Hunc iure felicem vocare non licet.
+        <!--lb/-->At iure custodem beatum dixeris.
       
       </p>
       
@@ -7723,14 +7700,14 @@
         <ref type="source"><choice><abbr>Euripidis.</abbr><expan/></choice></ref>
         
         Suos colens vivus parentes, est deo
-        <lb/>Gratus, simul vivus simulque mortuus.
+        <!--lb/-->Gratus, simul vivus simulque mortuus.
       
       </p>
       
       
       <p xml:id="EP_c23_p19" n="19">Nihil est quod magis decorum et honestum sit liberis,
-        <lb/>Quam si e patre bono nati sint,
-        <lb/>Et genitoribus dignam referant gratiam.</p>
+        <!--lb/-->Quam si e patre bono nati sint,
+        <!--lb/-->Et genitoribus dignam referant gratiam.</p>
       
           <p xml:id="EP_c23_p20" n="20">
             
@@ -7759,7 +7736,7 @@
         <ref type="source"><choice><abbr>Ex Epicteti Enchiridio, et Isocrate.</abbr><expan/></choice></ref>
         
         Liberos doctiores, quam ditiores relinquere studeto.
-        <lb/>        
+        <!--lb/-->        
         Filia aliena quaedam possessio est patri.
       
       </p>
@@ -7866,7 +7843,7 @@
         
         
         <p xml:id="EP_c24_p9" n="9">Lepores foliorum crepitus tenent:
-          <lb/>Sic viros parum viriles umbrae negotiorum.</p>
+          <!--lb/-->Sic viros parum viriles umbrae negotiorum.</p>
         
         
         <p xml:id="EP_c24_p10" n="10">
@@ -7942,7 +7919,7 @@
         <ref type="source"><choice><abbr>Euripidis.</abbr><expan/></choice></ref>
         
         Intelligens haud est, metu iam debilis:
-        <lb/>Animo resumpto, iam repente elatior.
+        <!--lb/-->Animo resumpto, iam repente elatior.
       
       </p>
       
@@ -7953,7 +7930,7 @@
         <ref type="source"><choice><abbr>Menandri.</abbr><expan/></choice></ref>
         
         Stultitia mihi videtur esse manifesta,
-        <lb/>Intelligere quidem quae convenit intelligi, cavenda autem non cavere.
+        <!--lb/-->Intelligere quidem quae convenit intelligi, cavenda autem non cavere.
       
       </p>
       
@@ -8415,9 +8392,9 @@
       
       
       <p xml:id="EP_c27_p9" n="9">Da, inquit venter. Si cum acceperis, modestus fueris,
-        <lb/>Alacriter dabimus. Sin inferioribus transmittis
-        <lb/>Stercus, accipies quidem, sed non opulente:
-        <lb/>Sin retinebis, opulente dabimus.</p>
+        <!--lb/-->Alacriter dabimus. Sin inferioribus transmittis
+        <!--lb/-->Stercus, accipies quidem, sed non opulente:
+        <!--lb/-->Sin retinebis, opulente dabimus.</p>
       
       
       <p xml:id="EP_c27_p10" n="10">
@@ -8548,7 +8525,7 @@
         <ref type="source"><choice><abbr>Theognidis.</abbr><expan/></choice></ref>
         
         Multo plures iam viros satietas quam fames perdidit.
-        <lb/>Viros, qui plus quam conveniret habere voluerunt.
+        <!--lb/-->Viros, qui plus quam conveniret habere voluerunt.
       
       </p>
       
@@ -9008,10 +8985,10 @@
       
       
       <p xml:id="EP_c30_p16" n="16">Multum meri parum sapere cogit.
-        <lb/>Non vini copia, si consyderare velimus,
-        <lb/>Eum qui biberit bacchari facit, sed bibentis ingenium.
-        <lb/>Indignum est, si quis plura loquatur, quam bibat.
-        <lb/>Nihil interim sciens, sed omnia simulate.</p>
+        <!--lb/-->Non vini copia, si consyderare velimus,
+        <!--lb/-->Eum qui biberit bacchari facit, sed bibentis ingenium.
+        <!--lb/-->Indignum est, si quis plura loquatur, quam bibat.
+        <!--lb/-->Nihil interim sciens, sed omnia simulate.</p>
       
       
       <p xml:id="EP_c30_p17" n="17">
@@ -9413,8 +9390,8 @@
       
       
       <p xml:id="EP_c32_p12" n="12">Nullus laudem voluptate comparavit:
-        <lb/>Nullus desidiosus, nobilis evasit.
-        <lb/>Sed labores pariunt nobilem fortitudinem.</p>
+        <!--lb/-->Nullus desidiosus, nobilis evasit.
+        <!--lb/-->Sed labores pariunt nobilem fortitudinem.</p>
       
       
       <p xml:id="EP_c32_p13" n="13">
@@ -9605,7 +9582,7 @@
         <ref type="source"><choice><abbr>Amphidis.</abbr><expan/></choice></ref>
         
         Qui iuranti nihil credit,
-        <lb/>Is peierare facile novit.
+        <!--lb/-->Is peierare facile novit.
       
       </p>
       
@@ -9819,10 +9796,10 @@
         <ref type="source"><choice><abbr>Philistionis.</abbr><expan/></choice></ref>
         
         Si videris improbum in altum sublatum,
-        <lb/>Splendidaque opulentia et fortuna exultantem,
-        <lb/>Superciliumque magis, quam pro fortuna tollentem,
-        <lb/>Huius quam citissime mutationem expectato:
-        <lb/>Altius enim tollitur, ut gravius ruat.
+        <!--lb/-->Splendidaque opulentia et fortuna exultantem,
+        <!--lb/-->Superciliumque magis, quam pro fortuna tollentem,
+        <!--lb/-->Huius quam citissime mutationem expectato:
+        <!--lb/-->Altius enim tollitur, ut gravius ruat.
       
       </p>
       
@@ -9833,7 +9810,7 @@
         <ref type="source"><choice><abbr>Menandri.</abbr><expan/></choice></ref>
         
         O ter miseros omnes qui turgent, et multum inflant sese,
-        <lb/>Isti enim naturam ignorant humanam.
+        <!--lb/-->Isti enim naturam ignorant humanam.
       
       </p>
       
@@ -10124,7 +10101,7 @@
           <ref type="source"><choice><abbr>Theologi.</abbr><expan/></choice></ref>
           
           Cuiuis mortali mortuo terra tumulus est:
-          <lb/>Quicquid enim e terra profectum est, et terra est et in terram redit.
+          <!--lb/-->Quicquid enim e terra profectum est, et terra est et in terram redit.
         
         </p>
         
@@ -10210,8 +10187,8 @@
         <ref type="source"><choice><abbr>Euripidis.</abbr><expan/></choice></ref>
         
         Lugere natos convenit tot in mala
-        <lb/>Venisse: mortuus laborem desinens
-        <lb/>Cum gaudio efferendus est ex aedibus.
+        <!--lb/-->Venisse: mortuus laborem desinens
+        <!--lb/-->Cum gaudio efferendus est ex aedibus.
       
       </p>
       
@@ -10258,7 +10235,7 @@
         <ref type="source"><choice><abbr>Menandri.</abbr><expan/></choice></ref>
         
         Ter misera et aerumnosa vitae natura est,
-        <lb/>Et plurimis referta curis undique.
+        <!--lb/-->Et plurimis referta curis undique.
       
       </p>
       
@@ -10277,7 +10254,7 @@
       
       
       <p xml:id="EP_c36_p27" n="27">Heu mortuis, quam cito fluit brevissima
-        <lb/>Et pristina omnes deserit inita gratia.</p>
+        <!--lb/-->Et pristina omnes deserit inita gratia.</p>
       
       
       <p xml:id="EP_c36_p28" n="28">
@@ -10500,7 +10477,7 @@
         <ref type="source"><choice><abbr>Euripidis.</abbr><expan/></choice></ref>
         
         Prudentia quam plurimas vinces manus.
-        <lb/>At imperita multitudo auget malum.
+        <!--lb/-->At imperita multitudo auget malum.
       
       </p>
       
@@ -10588,7 +10565,7 @@
         
         
         <p xml:id="EP_c38_p10" n="10">In ipso portu multis prospera navigatio versa est in naufragium:
-          <lb/>Multi ex maximis tempestatibus ad portum appulerunt.</p>
+          <!--lb/-->Multi ex maximis tempestatibus ad portum appulerunt.</p>
         
         
         <p xml:id="EP_c38_p11" n="11">Nec in tristitia de felicitate desperes, nec in felicitate calamitatem nullam expectes.</p>
@@ -11009,8 +10986,8 @@
         <ref type="source"><choice><abbr>Philistionis.</abbr><expan/></choice></ref>
         
         Qui non seipsum veretur
-        <lb/>Cum sit malefactorum sibi conscius,
-        <lb/>Qui potest alium nescientem vereri?
+        <!--lb/-->Cum sit malefactorum sibi conscius,
+        <!--lb/-->Qui potest alium nescientem vereri?
       
       </p>
       
@@ -15794,7 +15771,7 @@
         <ref type="source"><choice><abbr>Sophoclis in Aiace.</abbr><expan/></choice></ref>
         
         Dies abit reditque, sic mortalium       
-        <lb/>Quaecunque res contrarias vices habent.
+        <!--lb/-->Quaecunque res contrarias vices habent.
       
       </p>
       
