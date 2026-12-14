@@ -76,8 +76,8 @@ def merge_tei_files(input_folder, output_filename, edition_title, is_critica=Fal
 
 # --- ESECUZIONE ---
 
-folder_interp = "output_interpretativa"
-folder_crit = "output_critica"
+folder_interp = "output_interpretative"
+folder_crit = "output_critical"
 
 # Creazione dell'edizione unificata Interpretativa (senza numerazione extra)
 merge_tei_files(
