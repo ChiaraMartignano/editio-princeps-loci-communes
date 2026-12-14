@@ -4543,10 +4543,13 @@
     
       <!--pb n="205" xml:id="p205" facs="205.jpg"/-->
       <p xml:id="EP_c12_p89" n="89">
-        <ref type="source"><choice><abbr>Demosthenis.</abbr><expan/></choice></ref>        
-        Demosthenes cum animadvertisset avarum quendam efferri: Iste, inquit, cum vitam non vitalem vixerit, aliis vitam reliquit.        
-        <note type="translation" resp="#CG"><hi rend="italic">(Bios, Graecis et vitam et victum significat.)</hi></note>      
-      </p>
+          <ref type="source"><choice>
+              <abbr>Demosthenis.</abbr>
+              <expan/>
+            </choice></ref> Demosthenes cum animadvertisset avarum quendam efferri: "Iste", inquit,
+          "cum vitam non vitalem vixerit, aliis vitam reliquit". <note type="translation" resp="#CG"
+              ><hi rend="italic">(Bios, Graecis et vitam et victum significat.)</hi></note>
+        </p>
       
       
       <p xml:id="EP_c12_p90" n="90">Damnum lucro turpi magis expetendum: illud enim semel molestum erit, hoc vero semper.</p>
@@ -4566,15 +4569,11 @@
       
       
       <p xml:id="EP_c12_p93" n="93">
-        
-        
-        <ref type="source"><choice><abbr>Diphili.</abbr><expan/></choice></ref>
-        
-        Si nemo acciperet, nullus improbus esset:
-        <!--lb/-->Avaritia hoc est, quando ius et aequitatem
-        <!--lb/-->Spectare desistens, lucri perpetuo servus es.
-      
-      </p>
+          <ref type="source"><choice>
+              <abbr>Diphili.</abbr>
+              <expan/>
+            </choice></ref> Si nemo acciperet, nullus improbus esset: <!--lb/-->avaritia hoc est,
+          quando ius et aequitatem <!--lb/-->spectare desistens, lucri perpetuo servus es. </p>
       
       
       <p xml:id="EP_c12_p94" n="94">
@@ -4589,19 +4588,14 @@
       
       
       <p xml:id="EP_c12_p95" n="95">
-        
-        
-        <ref type="source"><choice><abbr>Isocratis.</abbr><expan/></choice></ref>
-        
-        Duabus de causis bona tua in pretio habeto: tum ut magnum damnum dissolvere
-        aut magnam iacturam resarcire possis, tum ut amico bono in miseriis versanti subvenias:
-        ad reliquam vero vitam incertam, non admodum, sed mediocriter aestimanda sunt.
-        
-        <note type="translation" resp="#CG" corresp="#latw1">Alias futura.</note>
-        
-        Praesentibus contentus esto, et <w xml:id="latw1">meliora</w> quaerito.
-      
-      </p>
+          <ref type="source"><choice>
+              <abbr>Isocratis.</abbr>
+              <expan/>
+            </choice></ref> Duabus de causis bona tua in pretio habeto: tum ut magnum damnum
+          dissolvere aut magnam iacturam resarcire possis, tum ut amico bono in miseriis versanti
+          subvenias. Ad reliquam vero vitam incertam, non admodum, sed mediocriter aestimanda sunt.
+            <note type="translation" resp="#CG" corresp="#latw1">Alias futura.</note> Praesentibus
+          contentus esto, et <w xml:id="latw1">meliora</w> quaerito. </p>
         
         </div>
       
@@ -4613,36 +4607,29 @@
         
         
         <p xml:id="EP_c13_p1" n="1">
-          
-          
-          <ref type="source"><choice><abbr>Matth. 6.</abbr><expan>Evangelium secundum Matthaeum, caput VI.</expan></choice></ref>
-          
-          Nolite, inquit dominus, soliciti esse animae vestrae, quid edatis, neque corpori quo induamini.
-        
-        </p>
+          <ref type="source"><choice>
+              <abbr>Matth. 6.</abbr>
+              <expan>Evangelium secundum Matthaeum, caput VI.</expan>
+            </choice></ref> "Nolite", inquit Dominus, "soliciti esse animae vestrae, quid edatis,
+          neque corpori quo induamini". </p>
         
         
         <p xml:id="EP_c13_p2" n="2">
-          
-          
-          <ref type="source"><choice><abbr>Philip. 4.</abbr><expan/></choice></ref>
-          
-          Ego didici iis quae mihi adsunt, contentus esse: novi et in humilitate vivere, novi et
-          in rerum magna copia versari: in omnibus rebus institutus sum, et saturari et esurire,
-          et copia uti et inopia: omnia possum per Christum qui me corroborat.
-        
-        </p>
+          <ref type="source"><choice>
+              <abbr>Philip. 4.</abbr>
+              <expan/>
+            </choice></ref> Ego didici iis quae mihi adsunt, contentus esse: novi et in humilitate
+          vivere, novi et in rerum magna copia versari. In omnibus rebus institutus sum, et saturari
+          et esurire, et copia uti et inopia: omnia possum per Christum qui me corroborat. </p>
         
         
         <p xml:id="EP_c13_p3" n="3">
-          
-          
-          <ref type="source"><choice><abbr>Solomonis 30.</abbr><expan/></choice></ref>
-          
-          Nec divitias, nec paupertatem mihi dederis domine: sed mihi constitue quae decet,
-          quaeque satis sint, ut ne impletus mendax fiam, ac dicam, Quis me videt? aut in paupertatem redactus furer, et divinum nomen iurem.
-        
-        </p>
+          <ref type="source"><choice>
+              <abbr>Solomonis 30.</abbr>
+              <expan/>
+            </choice></ref> Nec divitias, nec paupertatem mihi dederis Domine: sed mihi constitue
+          quae decet, quaeque satis sint, ut ne impletus mendax fiam, ac dicam, "Quis me videt?" aut
+          in paupertatem redactus furer, et divinum nomen iurem. </p>
         
         
         <p xml:id="EP_c13_p4" n="4">
@@ -4701,15 +4688,15 @@
         
         
         <p xml:id="EP_c13_p10" n="10">
-          
-          
-          <ref type="source"><choice><abbr>Nili.</abbr><expan/></choice></ref>
-          
-          Modus possessionis est necessitas corporis, quem transire immodestia est, non amplius necessitas.
-          Ut enim tunica ad corporis modulum aptata, usui est et ornamento: quae autem undique diffluit,
-          et pedibus implicatur, et humi trahitur indecore, ad omnem actionem impedimento est: sic possessio quae usum necessarium corporis excedit, virtutem impedit, multumque ab iis qui rerum naturam scrutantur, vituperatur et condemnatur.
-        
-        </p>
+          <ref type="source"><choice>
+              <abbr>Nili.</abbr>
+              <expan/>
+            </choice></ref> Modus possessionis est necessitas corporis, quem transire immodestia
+          est, non amplius necessitas. Ut enim tunica ad corporis modulum aptata, usui est et
+          ornamento: quae autem undique diffluit, et pedibus implicatur, et humi trahitur indecore,
+          ad omnem actionem impedimento est:. Sic possessio quae usum necessarium corporis excedit,
+          virtutem impedit, multumque ab iis qui rerum naturam scrutantur, vituperatur et
+          condemnatur. </p>
         
         
         <p xml:id="EP_c13_p11" n="11">In necessitatis terminis manere honestum est, et ne eos transiliamus omnibus viribus
