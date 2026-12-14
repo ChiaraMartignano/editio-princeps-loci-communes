@@ -4715,7 +4715,8 @@
       
     
       <!--pb n="206" xml:id="p206" facs="206.jpg"/-->
-      <p xml:id="EP_c13_p13" n="13">Rerum necessariarum possessio et usus, non qualitatem habet noxiam, sed quaemodum transit quantitatem.</p>
+      <p xml:id="EP_c13_p13" n="13">Rerum necessariarum possessio et usus, non qualitatem habet
+          noxiam, sed quae modum transit quantitatem.</p>
       
       
       <p xml:id="EP_c13_p14" n="14">
@@ -4743,13 +4744,11 @@
       
       
       <p xml:id="EP_c13_p17" n="17">
-        
-        
-        <ref type="source"><choice><abbr>Socrates.</abbr><expan/></choice></ref>
-        
-        Interrogatus a quodam, quis ei ditissimus videretur: Qui, inquit, minimis contentus est: nam contentum esse, naturae continet divitias.
-      
-      </p>
+          <ref type="source"><choice>
+              <abbr>Socrates.</abbr>
+              <expan/>
+            </choice></ref> Interrogatus a quodam, quis ei ditissimus videretur: "Qui", inquit,
+          "minimis contentus est: nam contentum esse, naturae continet divitias". </p>
       
       
       <p xml:id="EP_c13_p18" n="18">Quasi ad viam vitae non magni pretii viaticum, sed quod est magis necessarium componito.</p>
@@ -4766,14 +4765,12 @@
       
       
       <p xml:id="EP_c13_p20" n="20">
-        
-        
-        <ref type="source"><choice><abbr>Alexander.</abbr><expan/></choice></ref>
-        
-        Cum quidam ex numero amicorum, qui summe beneuoli videbantur, ei diceret,
-        Civitates subiectas maiora posse pendere tributas, respondit: Olitorem odi, qui radicitus evellit olera.
-      
-      </p>
+          <ref type="source"><choice>
+              <abbr>Alexander.</abbr>
+              <expan/>
+            </choice></ref> Cum quidam ex numero amicorum, qui summe benevoli videbantur, ei
+          diceret, "Civitates subiectas maiora posse pendere tributas", respondit: "Olitorem odi,
+          qui radicitus evellit olera". </p>
       
       
       <p xml:id="EP_c13_p21" n="21">
@@ -4806,17 +4803,17 @@
       </p>
       
       
-      <p xml:id="EP_c13_p24" n="24">Idem interrogatus quis esset in hominibus dives: Qui, inquit, contentus est.</p>
+      <p xml:id="EP_c13_p24" n="24">Idem interrogatus quis esset in hominibus dives: "Qui", inquit,
+          "contentus est".</p>
       
       
       <p xml:id="EP_c13_p25" n="25">
-        
-        
-        <ref type="source"><choice><abbr>Xanthippe.</abbr><expan/></choice></ref>
-        
-        Cum Xanthippe Socratem virum suum increparet, quod tenuiter se ad amicos accipiendos praepararet, dixit: Si nostri fuerint, nihil curabunt: sin alieni, nos de ipsis nihil curabimus.
-      
-      </p>
+          <ref type="source"><choice>
+              <abbr>Xanthippe.</abbr>
+              <expan/>
+            </choice></ref> Cum Xanthippe Socratem virum suum increparet, quod tenuiter se ad amicos
+          accipiendos praepararet, dixit: "Si nostri fuerint, nihil curabunt: sin alieni, nos de
+          ipsis nihil curabimus". </p>
         
         </div>
       
@@ -4828,37 +4825,30 @@
         
         
         <p xml:id="EP_c14_p1" n="1">
-          
-          
-          <ref type="source"><choice><abbr>Matthaei 6.</abbr><expan>Evangelium secundum Matthaeum, caput VI.</expan></choice></ref>
-          
-          Precantes, ne sitis multiloqui, ut solent ethnici, qui existimant se in suo multiloquio exauditum
-          iri: ne sitis igitur illis similes: scit enim pater vester quibus sit vobis opus, antequam ab
-          ipso petatis,
-        
-        </p>
+          <ref type="source"><choice>
+              <abbr>Matthaei 6.</abbr>
+              <expan>Evangelium secundum Matthaeum, caput VI.</expan>
+            </choice></ref> Precantes, ne sitis multiloqui, ut solent ethnici, qui existimant se in
+          suo multiloquio exauditum iri. Ne sitis igitur illis similes: scit enim pater vester
+          quibus sit vobis opus, antequam ab ipso petatis<choice><sic>,</sic><corr>.</corr></choice></p>
         
         
         <p xml:id="EP_c14_p2" n="2">
-          
-          
-          <ref type="source"><choice><abbr>Iacob. 5.</abbr><expan/></choice></ref>
-          
-          Affligitur quis inter vos? precetur: alacer est quis? psallat: aegrotat quis inter vos?
-          accersat presbyteros ecclesiae, qui super eum precentur, et oleo ungant in nomine domini:
-          et precatio fidei aegrotum servabit, eumque excitabit dominus: etsi peccata admiserit, remittentur ei.
-        
-        </p>
+          <ref type="source"><choice>
+              <abbr>Iacob. 5.</abbr>
+              <expan/>
+            </choice></ref> Affligitur quis inter vos? Precetur. Alacer est quis? Psallat. Aegrotat
+          quis inter vos? Accersat presbyteros ecclesiae, qui super eum precentur, et oleo ungant in
+          nomine Domini. Et precatio fidei aegrotum servabit, eumque excitabit Dominus: etsi peccata
+          admiserit, remittentur ei. </p>
         
         
         <p xml:id="EP_c14_p3" n="3">
-          
-          
-          <ref type="source"><choice><abbr>Solomonis 15.</abbr><expan/></choice></ref>
-          
-          Impiorum sacrificia execratur dominus, precationes autem rectorum apud eumsunt acceptae.
-        
-        </p>
+          <ref type="source"><choice>
+              <abbr>Solomonis 15.</abbr>
+              <expan/>
+            </choice></ref> Impiorum sacrificia execratur Dominus, precationes autem rectorum apud
+          eum sunt acceptae. </p>
         
         
         <p xml:id="EP_c14_p4" n="4">
@@ -4875,16 +4865,13 @@
         
         
         <p xml:id="EP_c14_p6" n="6">
-          
-          
-          <ref type="source"><choice><abbr>S. Basilii.</abbr><expan/></choice></ref>
-          
-          Auditus divinus ad audiendum voce non eget: novit enim etiam in cordis motu quae
-          petuntur dignoscere. An non audis Mosem nulla voce emissa, sed tacitis suspiriis cum
-          domino colloquentem exauditum esse a domino respondente, quid clamas ad me?
-          honestarum autem actionum praesentia magna vox est apud deum.
-        
-        </p>
+          <ref type="source"><choice>
+              <abbr>S. Basilii.</abbr>
+              <expan/>
+            </choice></ref> Auditus divinus ad audiendum voce non eget: novit enim etiam in cordis
+          motu quae petuntur dignoscere. An non audis Mosem nulla voce emissa, sed tacitis suspiriis
+          cum Domino colloquentem exauditum esse a Domino respondente, quid clamas ad me? Honestarum
+          autem actionum praesentia magna vox est apud Deum. </p>
         
         
         <p xml:id="EP_c14_p7" n="7">
@@ -4898,12 +4885,16 @@
         
         
         <p xml:id="EP_c14_p8" n="8">
-          
-          
-          <ref type="source"><choice><abbr>Chrysostomi.</abbr><expan/></choice></ref>
-          
-          Magna quaedam res est et utilis precatio, si mente grata fiat, si ad gratias deo agendas instituamur, non solum cum aliquid accipimus, sed et cum repulsam ferimus. Interdum enim dat, interdum etiam non dat, utrumque utiliter: ut sive accipias, sive non 
-          <!--pb n="207" xml:id="p207" facs="207.jpg"/-->accipias, aliquid tamen receperis in nihil recipiendo: utque impetraris, sive impetres sivenon impetres in non impetrando: est enim interdum non accipere utilius: nisi enimutile nobis esset aliquando non accipere, omnino dedisset: utiliter autem re aliqua excidere, assequi est.</p>
+          <ref type="source"><choice>
+              <abbr>Chrysostomi.</abbr>
+              <expan/>
+            </choice></ref> Magna quaedam res est et utilis precatio, si mente grata fiat, si ad
+          gratias Deo agendas instituamur, non solum cum aliquid accipimus, sed et cum repulsam
+          ferimus. Interdum enim dat, interdum etiam non dat, utrumque utiliter: ut sive accipias,
+          sive non <!--pb n="207" xml:id="p207" facs="207.jpg"/-->accipias, aliquid tamen receperis
+          in nihil recipiendo: utque impetraris, sive impetres sivenon impetres in non impetrando:
+          est enim interdum non accipere utilius: nisi enimutile nobis esset aliquando non accipere,
+          omnino dedisset: utiliter autem re aliqua excidere, assequi est.</p>
       
       
       <p xml:id="EP_c14_p9" n="9">Cum ex puris labris exit deprecatio, et ex corde non simulato, pervenit ad aurem
