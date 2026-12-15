@@ -5426,14 +5426,11 @@
     
       <!--pb n="210" xml:id="p210" facs="210.jpg"/-->
       <p xml:id="EP_c16_p16" n="16">
-        
-        
-        <ref type="source"><choice><abbr>Euripidis.</abbr><expan/></choice></ref>
-        
-        Omnes sumus ad monendum docti,
-        <!--lb/-->Ipsi vero cum delinquimus non sentimus.
-      
-      </p>
+          <ref type="source"><choice>
+              <abbr>Euripidis.</abbr>
+              <expan/>
+            </choice></ref> Omnes sumus ad monendum docti, <!--lb/-->ipsi vero cum delinquimus non
+          sentimus. </p>
       
       
         <p xml:id="EP_c16_p17" n="17">
@@ -5457,7 +5454,9 @@
         
       
       
-        <p xml:id="EP_c16_p19" n="19">Melius est monere, quam convitium facere: illud enim lenitatis et amicitiae plenum, hoc vero acerbum et contumeliosum est: illud item peccantem corrigit, hoc solum redarguit.</p>
+        <p xml:id="EP_c16_p19" n="19">Melius est monere, quam convitium facere: illud enim lenitatis
+          et amicitiae plenum, hoc vero acerbum et contumeliosum est. Illud item peccantem corrigit,
+          hoc solum redarguit.</p>
         
         
         <p xml:id="EP_c16_p20" n="20">
@@ -5487,22 +5486,20 @@
       <head rend="align-center bold">De eruditione et philosophia. Sermo XVII.</head>
       
       
-        <p xml:id="EP_c17_p1" n="1">          
-          
-          <ref type="source"><choice><abbr>Ioannis 7.</abbr><expan>Evangelium secundum Ioannem, caput VII.</expan></choice></ref>
-          
-          Ascendit Iesus in templum, et docuit turbas: mirabantur autem Iudaei, dicentes: Quomodo hic literas novit, cum non didicerit?
-          
-        </p>
+        <p xml:id="EP_c17_p1" n="1">
+          <ref type="source"><choice>
+              <abbr>Ioannis 7.</abbr>
+              <expan>Evangelium secundum Ioannem, caput VII.</expan>
+            </choice></ref> Ascendit Iesus in templum, et docuit turbas. Mirabantur autem Iudaei,
+          dicentes: "Quomodo hic literas novit, cum non didicerit?". </p>
         
         
-        <p xml:id="EP_c17_p2" n="2">          
-          
-          <ref type="source"><choice><abbr>Apostoli.</abbr><expan/></choice></ref>
-          
-          Si quis videtur sapiens esse inter vos in hoc saeculo, stultus fiat, ut sit sapiens. Sapientia enim huius mundi apud deum stultitia est.
-          
-        </p>
+        <p xml:id="EP_c17_p2" n="2">
+          <ref type="source"><choice>
+              <abbr>Apostoli.</abbr>
+              <expan/>
+            </choice></ref> Si quis videtur sapiens esse inter vos in hoc saeculo, stultus fiat, ut
+          sit sapiens. Sapientia enim huius mundi apud Deum stultitia est. </p>
       
       
       <p xml:id="EP_c17_p3" n="3">
@@ -5529,13 +5526,11 @@
         
         
         <p xml:id="EP_c17_p6" n="6">
-          
-          
-          <ref type="source"><choice><abbr>S. Basilii.</abbr><expan/></choice></ref>
-          
-          Melius et utilius est idiotam et imperitum, et per charitatem deo proximum esse, quam cum multa scientia et peritia maledicum in dominum suum deprehendi.
-          
-        </p>
+          <ref type="source"><choice>
+              <abbr>S. Basilii.</abbr>
+              <expan/>
+            </choice></ref> Melius et utilius est idiotam et imperitum, et per charitatem Deo
+          proximum esse, quam cum multa scientia et peritia maledicum in Dominum suum deprehendi. </p>
         
         
         <p xml:id="EP_c17_p7" n="7">
