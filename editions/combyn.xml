@@ -5643,13 +5643,18 @@
       
       
         <p xml:id="EP_c17_p24" n="24">
-          
-          
-          <ref type="source"><choice><abbr>Aristotelis.</abbr><expan/></choice></ref>
-          
-          Beatitudo in possessione multarum rerum ponenda non est, sed in animo bene constituto: neque enim quisquam corpus beatum dicat, quod splendidis sit ornatum vestimentis, sed quod sanum sit et optime constitutum, etiamsi nihil eorum quae ante dicta sunt, adsit. Eodem modo et animus si fuerit bene institutus: et homo beatus est dicendus, non si rebus externis splendidus ornatusque fuerit, cum ipse sit nihili homo: non enim equum, si ornamenta habeat aurea et pretiosa magni aestimamus cum sit ignavus: sed qui optime est corpore constituto, hunc maxime laudare solemus. Quemadmodum enim si quis suis vernis dominus deterior sit, ridiculus esse solet: sic eos miseros iudicamus, quibus contigit ut seipsis maiores haberent opes.
-          
-        </p>
+          <ref type="source"><choice>
+              <abbr>Aristotelis.</abbr>
+              <expan/>
+            </choice></ref> Beatitudo in possessione multarum rerum ponenda non est, sed in animo
+          bene constituto: neque enim quisquam corpus beatum dicat, quod splendidis sit ornatum
+          vestimentis, sed quod sanum sit et optime constitutum, etiamsi nihil eorum quae ante dicta
+          sunt, adsit. Eodem modo et animus si fuerit bene institutus: et homo beatus est dicendus,
+          non si rebus externis splendidus ornatusque fuerit, cum ipse sit nihili homo. Non enim
+          equum, si ornamenta habeat aurea et pretiosa magni aestimamus cum sit ignavus: sed qui
+          optime est corpore constituto, hunc maxime laudare solemus. Quemadmodum enim si quis suis
+          vernis dominus deterior sit, ridiculus esse solet: sic eos miseros iudicamus, quibus
+          contigit ut seipsis maiores haberent opes. </p>
       
       
       <p xml:id="EP_c17_p25" n="25">
@@ -5684,19 +5689,20 @@
       </p>
       
       
-      <p xml:id="EP_c17_p28" n="28">
-        Divitem quendam indoctum conspicatus: Ecce, inquit, aureum mancipium.
-      
-      </p>
+      <p xml:id="EP_c17_p28" n="28"> Divitem quendam indoctum conspicatus: "Ecce", inquit, "aureum
+          mancipium". </p>
       
       
-      <p xml:id="EP_c17_p29" n="29">Idem interrogatus quod esset animalium pulcherrimum: Homo, inquit, ornatusdoctrina.</p>
+      <p xml:id="EP_c17_p29" n="29">Idem interrogatus quod esset animalium pulcherrimum: "Homo",
+          inquit, "ornatus doctrina".</p>
       
       
-        <p xml:id="EP_c17_p30" n="30">Cum quidam eum per convitium barbarum vocaret: Ego, inquit, sermone sum barbarus, vos autem moribus.</p>
+        <p xml:id="EP_c17_p30" n="30">Cum quidam eum per convitium barbarum vocaret: "Ego", inquit,
+          "sermone sum barbarus, vos autem moribus".</p>
         
       
-      <p xml:id="EP_c17_p31" n="31">Idem rogatus quaenam optima esset disciplina: Dediscere mala, respondit.</p>
+      <p xml:id="EP_c17_p31" n="31">Idem rogatus quaenam optima esset disciplina: "Dediscere mala",
+          respondit.</p>
       
       
       <p xml:id="EP_c17_p32" n="32">
@@ -5710,13 +5716,11 @@
       
       
       <p xml:id="EP_c17_p33" n="33">
-        
-        
-        <ref type="source"><choice><abbr>Diogenes.</abbr><expan/></choice></ref>
-        
-        Rogatus quod onus terra gravissimum sustineret: Indoctum hominem, inquit.
-      
-      </p>
+          <ref type="source"><choice>
+              <abbr>Diogenes.</abbr>
+              <expan/>
+            </choice></ref> Rogatus quod onus terra gravissimum sustineret: "Indoctum hominem",
+          inquit. </p>
       
       
         <p xml:id="EP_c17_p34" n="34">
@@ -5730,13 +5734,11 @@
         
         
         <p xml:id="EP_c17_p35" n="35">
-          
-          
-          <ref type="source"><choice><abbr>Solonis.</abbr><expan/></choice></ref>
-          
-          Cum vituperaretur aliquando, quod lite sibi intenta oratorem adhiberet: Etenim, inquit, quum coenam paro, coquum conduco.
-          
-        </p>
+          <ref type="source"><choice>
+              <abbr>Solonis.</abbr>
+              <expan/>
+            </choice></ref> Cum vituperaretur aliquando, quod lite sibi intenta oratorem adhiberet:
+          "Etenim", inquit, "quum coenam paro, coquum conduco". </p>
       
       
       <p xml:id="EP_c17_p36" n="36">
@@ -5760,42 +5762,43 @@
       
       
         <p xml:id="EP_c17_p38" n="38">
-          
-          
-          <ref type="source"><choice><abbr>Empedoclis.</abbr><expan/></choice></ref>
-          
-          Empedocles physicus cum quidam se neminem sapientem invenire posse diceret: Merito, inquit: qui enim quaerat sapientem, eum prius oportet esse sapientem.
-          
-        </p>
+          <ref type="source"><choice>
+              <abbr>Empedoclis.</abbr>
+              <expan/>
+            </choice></ref> Empedocles physicus cum quidam se neminem sapientem invenire posse
+          diceret: "Merito", inquit, "qui enim quaerat sapientem, eum prius oportet esse sapientem". </p>
         
         
         <p xml:id="EP_c17_p39" n="39">
-          
-          
-          <ref type="source"><choice><abbr>Theocriti.</abbr><expan/></choice></ref>
-          
-          Theocritus Chius cum malus quidam poëta recitatis carminibus eum rogaret, quae sibi viderentur bene dicta: Quae, inquit, praetermisisti.
-          
-        </p>
+          <ref type="source"><choice>
+              <abbr>Theocriti.</abbr>
+              <expan/>
+            </choice></ref> Theocritus Chius cum malus quidam poëta recitatis carminibus eum
+          rogaret, quae sibi viderentur bene dicta: "Quae", inquit, "praetermisisti". </p>
         
         
         <p xml:id="EP_c17_p40" n="40">
-          
-          
-          <ref type="source"><choice><abbr>Hieronis.</abbr><expan/></choice></ref>
-          
-          Hieron Siculus tyrannus, cum Xenophanes Colophonius poëta Homerum vituperaret, quot famulos haberet, interrogavit: cumque is se duos habere respondisset, eosque vix alere posse: tum tyrannus, Non te pudet, inquit, Homerum vituperare, qui defunctus etiam amplius quam decem milia nutrit.
-          
-        </p>
+          <ref type="source"><choice>
+              <abbr>Hieronis.</abbr>
+              <expan/>
+            </choice></ref> Hieron Siculus tyrannus, cum Xenophanes Colophonius poëta Homerum
+          vituperaret, quot famulos haberet, interrogavit. Cumque is se duos habere respondisset,
+          eosque vix alere posse: tum tyrannus, "Non te pudet", inquit, "Homerum vituperare, qui
+          defunctus etiam amplius quam decem milia nutrit". </p>
       
       
-        <p xml:id="EP_c17_p41" n="41">Philosophus quidam cum duos haberet discipulos: alterum hebetem, sed laboriosum: alterum ingeniosum, sed desidem et pigrum: Ambo, inquit, male pereatis: quia tu cum velis, non potes: tu vero cum possis, non vis.</p>
+        <p xml:id="EP_c17_p41" n="41">Philosophus quidam cum duos haberet discipulos: alterum
+          hebetem, sed laboriosum; alterum ingeniosum, sed desidem et pigrum: "Ambo", inquit, "male
+          pereatis: quia tu cum velis, non potes; tu vero cum possis, non vis".</p>
         
         
-        <p xml:id="EP_c17_p42" n="42">Idem dicebat magistros a discipulis magnam mercedem exigere debere: ab ingeniosis quidem, quod multa discant: ab hebetibus, quod multum molestiae exhibeant.</p>
+        <p xml:id="EP_c17_p42" n="42">Idem dicebat magistros a discipulis magnam mercedem exigere
+          debere: ab ingeniosis quidem, quod multa discant; ab hebetibus, quod multum molestiae
+          exhibeant.</p>
         
         
-        <p xml:id="EP_c17_p43" n="43">Idem interrogatus, quid esset a philosophia adiutus, respondit: Ut libenter et iniussus faciam, quae caeteri legum metu faciunt.</p>
+        <p xml:id="EP_c17_p43" n="43">Idem interrogatus, quid esset a philosophia adiutus,
+          respondit: "Ut libenter et iniussus faciam, quae caeteri legum metu faciunt".</p>
         
         
         <p xml:id="EP_c17_p44" n="44">
