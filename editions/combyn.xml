@@ -5201,9 +5201,9 @@
       
     
       <!--pb n="209" xml:id="p209" facs="209.jpg"/-->
-      <p xml:id="EP_c15_p22" n="22">Cum Atticus quidam accusaret eum, ac percunctaretur: Cur Lacedaemonios laudans
-        non magis apud illos habitas? Quia medicus, inquit, qui sanitatis effector est, cum
-        valentibus non versatur.</p>
+      <p xml:id="EP_c15_p22" n="22">Cum Atticus quidam accusaret eum, ac percunctaretur: "Cur
+          Lacedaemonios laudans non magis apud illos habitas?", "Quia medicus", inquit, "qui
+          sanitatis effector est, cum valentibus non versatur".</p>
       
       
       <p xml:id="EP_c15_p23" n="23">
@@ -5269,12 +5269,12 @@
       
       
       <p xml:id="EP_c15_p32" n="32">
-        <ref type="source"><choice><abbr>Antagoras.</abbr><expan/></choice></ref>
-        
-        Antagoras cum Thebaidos librum apud Boeotos recitaret, nec quisquam recitanti applauderet,
-        complicato volumine: Merito, inquit, vocamini Boeoti, quia boumhabetis aures.
-      
-      </p>
+          <ref type="source"><choice>
+              <abbr>Antagoras.</abbr>
+              <expan/>
+            </choice></ref> Antagoras cum Thebaidos librum apud Boeotos recitaret, nec quisquam
+          recitanti applauderet, complicato volumine: "Merito", inquit, "vocamini Boeoti, quia
+          boumhabetis aures". </p>
       
       
       <p xml:id="EP_c15_p33" n="33">
@@ -5310,14 +5310,11 @@
         
         
         <p xml:id="EP_c16_p1" n="1">
-          
-          
-          <ref type="source"><choice><abbr>Ioan. 5.</abbr><expan/></choice></ref>
-          
-          Dixit dominus paralytico, Ecce sanus factus es, posthac ne peccato, ne quid tibi
-          deterius contingat.
-        
-        </p>
+          <ref type="source"><choice>
+              <abbr>Ioan. 5.</abbr>
+              <expan/>
+            </choice></ref> Dixit Dominus paralytico, "Ecce sanus factus es, posthac ne peccato, ne
+          quid tibi deterius contingat". </p>
         
         
         <p xml:id="EP_c16_p2" n="2">
@@ -5342,13 +5339,11 @@
         
         
         <p xml:id="EP_c16_p4" n="4">
-          
-          
-          <ref type="source"><choice><abbr>Sirach 18.</abbr><expan/></choice></ref>
-          
-          Misericordia domini super universam carnem, reprehendens, et admonens, et convertens tanquam pastor gregem suum.
-          
-        </p>
+          <ref type="source"><choice>
+              <abbr>Sirach 18.</abbr>
+              <expan/>
+            </choice></ref> Misericordia Domini super universam carnem, reprehendens, et admonens,
+          et convertens tanquam pastor gregem suum. </p>
         
         
         <p xml:id="EP_c16_p5" n="5">
@@ -5406,13 +5401,11 @@
         
         
         <p xml:id="EP_c16_p13" n="13">
-          
-          
-          <ref type="source"><choice><abbr>Demosthenes.</abbr><expan/></choice></ref>
-          
-          Cum quidam interrogaret, quo tandem modo aliquis sibi praeceptor fieri posset: Si, inquit, quae in aliis reprehendit, in se maxime reprehendat.
-          
-        </p>
+          <ref type="source"><choice>
+              <abbr>Demosthenes.</abbr>
+              <expan/>
+            </choice></ref> Cum quidam interrogaret, quo tandem modo aliquis sibi praeceptor fieri
+          posset: "Si", inquit, "quae in aliis reprehendit, in se maxime reprehendat". </p>
         
         
         <p xml:id="EP_c16_p14" n="14">
