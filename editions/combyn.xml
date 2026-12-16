@@ -6185,27 +6185,22 @@
     
       <!--pb n="214" xml:id="p214" facs="214.jpg"/-->
       <p xml:id="EP_c18_p35" n="35">
-        
-        
-        <ref type="source"><choice><abbr>Ex Phavorini commentariis.</abbr><expan/></choice></ref>
-        
-        Si secunda uteris fortuna, ne superbè te geras: sin adversa, ne deiiciaris: fortunae mutationes fac scias fortiter ferre.
-      
-      </p>
+          <ref type="source"><choice>
+              <abbr>Ex Phavorini commentariis.</abbr>
+              <expan/>
+            </choice></ref> Si secunda uteris fortuna, ne superbe te geras: sin adversa, ne
+          deiiciaris. Fortunae mutationes fac scias fortiter ferre. </p>
       
       
       <p xml:id="EP_c18_p36" n="36">
-        
-        
-        <ref type="source"><choice><abbr>Alexandri.</abbr><expan/></choice></ref>
-        
-        Alexander rex Diogenem in dolio dormientem conspicatus: Odolium, inquit, sapientiae plenum. Philosophus autem cum surrexisset: O maxime rex, inquit,
-        <!--lb/-->Malo fortunae stillam, quam sapientiae dolium.
-        <!--lb/-->Cui quidam ex sapientiae studiosis respondit:
-        <!--lb/-->Pluris mihi est sapientiae gutta, quam fortunae pelagus.
-        <!--lb/-->Sapientia enim absente infelix est animus.
-      
-      </p>
+          <ref type="source"><choice>
+              <abbr>Alexandri.</abbr>
+              <expan/>
+            </choice></ref> Alexander rex Diogenem in dolio dormientem conspicatus: "O dolium",
+          inquit, "sapientiae plenum". Philosophus autem cum surrexisset: "O maxime rex", inquit,
+          <!--lb/-->"Malo fortunae stillam, quam sapientiae dolium". <!--lb/-->Cui quidam ex
+          sapientiae studiosis respondit: <!--lb/-->"Pluris mihi est sapientiae gutta, quam fortunae
+          pelagus. <!--lb/-->Sapientia enim absente infelix est animus". </p>
       
       
       <p xml:id="EP_c18_p37" n="37">
@@ -6219,13 +6214,11 @@
       
       
       <p xml:id="EP_c18_p38" n="38">
-        
-        
-        <ref type="source"><choice><abbr>Demetrii phal.</abbr><expan/></choice></ref>
-        
-        Qui adversam fortunam ferre non posset, eum ne secundam quidem ferre possedicebat.
-      
-      </p>
+          <ref type="source"><choice>
+              <abbr>Demetrii phal.</abbr>
+              <expan/>
+            </choice></ref> Qui adversam fortunam ferre non posset, eum ne secundam quidem ferre
+          posse dicebat. </p>
       
       
       <p xml:id="EP_c18_p39" n="39">
@@ -6290,46 +6283,31 @@
       
       
         <p xml:id="EP_c18_p50" n="50">
-          
-          
-          <ref type="source"><choice><abbr>Zeno.</abbr><expan/></choice></ref>
-          
-          Zeno facto naufragio cum omnia sua amisisset, nihil molle aut non generosum locutus est, sed: Euge, inquit, o fortuna, tu nos ad hoc palliolum redegisti.
-          
-        </p>
+          <ref type="source"><choice>
+              <abbr>Zeno.</abbr>
+              <expan/>
+            </choice></ref> Zeno facto naufragio cum omnia sua amisisset, nihil molle aut non
+          generosum locutus est, sed: "Euge", inquit, "o fortuna, tu nos ad hoc palliolum
+          redegisti". </p>
         
         
         <p xml:id="EP_c18_p51" n="51">
-          
-          
-          <ref type="source"><choice><abbr>Hieronis.</abbr><expan/></choice></ref>
-          
-          Idem cum rogaretur quis esset felix: Qui, inquit, corpore est sano, animo autem liberali, et ingenio docili.
-          
-        </p>
+          <ref type="source"><choice>
+              <abbr>Hieronis.</abbr>
+              <expan/>
+            </choice></ref> Idem cum rogaretur quis esset felix: "Qui", inquit, "corpore est sano,
+          animo autem liberali, et ingenio docili". </p>
       
       
       <p xml:id="EP_c18_p52" n="52">
-        
-        
-        <ref type="source"><choice><abbr>Thaletis.</abbr><expan/></choice></ref>
-        
-        Idem cum rogaretur quemadmodum quis calamitatem optime ferre posset: Si, inquit, hostes videat in maiore versari miseria.
-      
-      </p>
+          <ref type="source"><choice>
+              <abbr>Thaletis.</abbr>
+              <expan/>
+            </choice></ref> Idem cum rogaretur quemadmodum quis calamitatem optime ferre posset:
+          "Si", inquit, "hostes videat in maiore versari miseria". </p>
       
       
-        <p xml:id="EP_c18_p53" n="53">
-          
-          
-          <ref type="source"><choice><abbr>Thaletis.</abbr><expan/></choice></ref>
-          
-          Idem cum rogaretur quemadmodum quis calamitatem optime ferre posset: Si, inquit, hostes videat in maiore versari miseria.
-          
-        </p>
-      
-      
-      <p xml:id="EP_c18_p54" n="54">
+      <p xml:id="EP_c18_p53" n="53">
         
         Idem dicebat <note type="translation" resp="#CG">
           <w xml:lang="grc" corresp="#grcw26">παθήματα</w>.          
@@ -6340,21 +6318,18 @@
       </p>
       
       
-      <p xml:id="EP_c18_p55" n="55">Laetare si quid tibi boni acciderit: moderate dole, si quid mali.</p>
+      <p xml:id="EP_c18_p54" n="54">Laetare si quid tibi boni acciderit: moderate dole, si quid mali.</p>
+      
+      
+      <p xml:id="EP_c18_p55" n="55">
+          <ref type="source"><choice>
+              <abbr>Philistionis.</abbr>
+              <expan/>
+            </choice></ref> Calamitates nostrae, calamitatibus solvuntur, <!--lb/-->dum aliena mala
+          nostris solatio sunt. </p>
       
       
       <p xml:id="EP_c18_p56" n="56">
-        
-        
-        <ref type="source"><choice><abbr>Philistionis.</abbr><expan/></choice></ref>
-        
-        Calamitates nostrae, calamitatibus solvuntur,
-        <!--lb/-->Dum aliena mala nostris solatio sunt.
-      
-      </p>
-      
-      
-      <p xml:id="EP_c18_p57" n="57">
         
         
         <ref type="source"><choice><abbr>Euripidis.</abbr><expan/></choice></ref>
@@ -6365,17 +6340,15 @@
       </p>
       
       
-      <p xml:id="EP_c18_p58" n="58">Satis est Deus ipse iuvare volens.</p>
+      <p xml:id="EP_c18_p57" n="57">Satis est Deus ipse iuvare volens.</p>
       
       
-        <p xml:id="EP_c18_p59" n="59">
-          
-          
-          <ref type="source"><choice><abbr>Iosephi.</abbr><expan/></choice></ref>
-          
-          Quemadmodum ineptorum est secunda fortuna nimium efferri: sic mollium est adversa deiici et terreri: facilis est enim in utraque mutatio.
-          
-        </p>
+        <p xml:id="EP_c18_p58" n="58">
+          <ref type="source"><choice>
+              <abbr>Iosephi.</abbr>
+              <expan/>
+            </choice></ref> Quemadmodum ineptorum est secunda fortuna nimium efferri, sic mollium
+          est adversa deiici et terreri: facilis est enim in utraque mutatio. </p>
       </div>
       
       
