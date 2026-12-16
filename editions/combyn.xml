@@ -6555,16 +6555,12 @@
     
       <!--pb n="216" xml:id="p216" facs="216.jpg"/-->
       <p xml:id="EP_c19_p26" n="26">
-        
-        
-        <ref type="source"><choice><abbr>Euripidis.</abbr><expan/></choice></ref>
-        
-        Pudor mortalibus utilior est quam ira.
-        <!--lb/-->Quemadmodum autem corpus nostrum mortale est,
-        <!--lb/-->Sic convenit iram non habere
-        <!--lb/-->Immortalem, eum qui temperantia uti noverit.
-      
-      </p>
+          <ref type="source"><choice>
+              <abbr>Euripidis.</abbr>
+              <expan/>
+            </choice></ref> Pudor mortalibus utilior est quam ira. <!--lb/-->Quemadmodum autem
+          corpus nostrum mortale est, <!--lb/-->sic convenit iram non habere <!--lb/-->immortalem,
+          eum qui temperantia uti noverit. </p>
       
       
         <p xml:id="EP_c19_p27" n="27">
@@ -6582,7 +6578,7 @@
           
           <ref type="source"><choice><abbr>Arriani.</abbr><expan/></choice></ref>
           
-          Sunt nonnulli leniter magnanimi, qui sedate et quasi lente et ira remota ea omnia agunt, quae vehementer ira concitati: quorum peccatum et inconsyderantiam ut longe deteriorem quam eorum qui ira vehementi commoventur, cavere debemus. Hi enim cito ad satietatem ultionis perveniunt: illi vero in longum tempus protrahunt, ut qui leviter febricitant.
+          Sunt nonnulli leniter magnanimi, qui sedate et quasi lente et ira remota ea omnia agunt, quae vehementer ira concitati: quorum peccatum et inconsy<!-- i? -->derantiam ut longe deteriorem quam eorum qui ira vehementi commoventur, cavere debemus. Hi enim cito ad satietatem ultionis perveniunt: illi vero in longum tempus protrahunt, ut qui leviter febricitant.
           
         </p>
       
@@ -6625,13 +6621,13 @@
       
       
         <p xml:id="EP_c19_p33" n="33">
-          
-          
-          <ref type="source"><choice><abbr>Plato.</abbr><expan/></choice></ref>
-          
-          Iratus aliquando praesente Xenocrate: Cape, inquit, hunc, et flagris caedito: ego enim sum iratus. Aiunt etiam eum, cum puero minatus esset, diu suspensum et perplexum stetisse: causamque rogatum, respondisse, cruciare et se punire a se concitatam iram.
-          
-        </p>
+          <ref type="source"><choice>
+              <abbr>Plato.</abbr>
+              <expan/>
+            </choice></ref> Iratus aliquando praesente Xenocrate: "Cape", inquit, "hunc, et flagris
+          caedito: ego enim sum iratus". Aiunt etiam eum, cum puero minatus esset, diu suspensum et
+          perplexum stetisse: causamque rogatum, respondisse, cruciare et se punire a se concitatam
+          iram. </p>
         
         
         <p xml:id="EP_c19_p34" n="34">
@@ -6654,30 +6650,23 @@
       
       
       <p xml:id="EP_c19_p36" n="36">
-        
-        
-        <ref type="source"><choice><abbr>Menandri.</abbr><expan/></choice></ref>
-        
-        Vir improbus clementis speciem gerens,
-        <!--lb/-->Occultus est <note type="translation" resp="#CG">
-          <w xml:lang="grc" corresp="#">τοῖς</w> <w xml:lang="grc" corresp="#grcw28">πλησίον</w>
-        </note> <w xml:id="grcw28">vicinis</w> laqueus.
-      
-      </p>
-      
-      
-      <p xml:id="EP_c19_p37" n="37">
-        
-        
-        Irae nullum est ut apparet remedium,
-        <!--lb/-->Nisi bene composita amici oratio.
-      
-      </p>
+          <ref type="source"><choice>
+              <abbr>Menandri.</abbr>
+              <expan/>
+            </choice></ref> Vir improbus clementis speciem gerens, <!--lb/-->occultus est <note
+            type="translation" resp="#CG">
+            <w xml:lang="grc" corresp="#">τοῖς</w>
+            <w xml:lang="grc" corresp="#grcw28">πλησίον</w>
+          </note>
+          <w xml:id="grcw28">vicinis</w> laqueus. </p>
       
       
-      <p xml:id="EP_c19_p38" n="38">Etiamsi vehementer doleas, nihil tamen
-        <!--lb/-->Irritatus agas temere: nam in perturbationibus
-        <!--lb/-->Iram vincere, maxime sapientis est.</p>
+      <p xml:id="EP_c19_p37" n="37"> Irae nullum est ut apparet remedium, <!--lb/-->nisi bene
+          composita amici oratio. </p>
+      
+      
+      <p xml:id="EP_c19_p38" n="38">Etiamsi vehementer doleas, nihil tamen <!--lb/-->irritatus agas
+          temere: nam in perturbationibus <!--lb/-->iram vincere, maxime sapientis est.</p>
       
       
       <p xml:id="EP_c19_p39" n="39">
@@ -6700,7 +6689,9 @@
       </p>
       
       
-        <p xml:id="EP_c19_p41" n="41">Aristippus Cyrenaeus philosophus quendam iratum conspicatus, verbisque succensentem: Non (inquit) irae verba accommodemus, sed verbis iram sedemus.</p>
+        <p xml:id="EP_c19_p41" n="41">Aristippus Cyrenaeus philosophus quendam iratum conspicatus,
+          verbisque succensentem: "Non", inquit, "irae verba accommodemus, sed verbis iram
+          sedemus".</p>
         
       
       <p xml:id="EP_c19_p42" n="42">
