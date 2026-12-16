@@ -5985,13 +5985,11 @@
     
       <!--pb n="213" xml:id="p213" facs="213.jpg"/-->
         <p xml:id="EP_c18_p4" n="4">
-          
-          
-          <ref type="source"><choice><abbr>Sirach 18.</abbr><expan/></choice></ref>
-          
-          Memento famis tempore, saturitatis: et mendicitatis ac egestatis, divitiarum tempore: mutatur tempus a matutino usque ad vesperam.
-          
-        </p>
+          <ref type="source"><choice>
+              <abbr>Sirach 18.</abbr>
+              <expan/>
+            </choice></ref> Memento famis tempore, saturitatis, et mendicitatis ac egestatis,
+          divitiarum tempore: mutatur tempus a matutino usque ad vesperam. </p>
       
       
       <p xml:id="EP_c18_p5" n="5">
@@ -6004,7 +6002,8 @@
       </p>
       
       
-      <p xml:id="EP_c18_p6" n="6">Ut te fata volunt, sic fertor: sin minus, ipseMoerorem quaeres, fataque te rapient.</p>
+      <p xml:id="EP_c18_p6" n="6">Ut te fata volunt, sic fertor: sin minus, ipse<!--lb/--> Moerorem quaeres,
+          fataque te rapient.</p>
       
       
         <p xml:id="EP_c18_p7" n="7">
@@ -6021,13 +6020,13 @@
         
         
         <p xml:id="EP_c18_p9" n="9">
-          
-          
-          <ref type="source"><choice><abbr>Chrysostomi.</abbr><expan/></choice></ref>
-          
-          Illud certo persuasi tenere debemus, nobis utiliter omnia a deo administrari, modum autem non esse quaerendum quo id fiat: nec si ignoremus, aegre ferre aut tristari debemus: nec enim fieri potest, ut haec sciamus, nec scire quicquam prodest: tum quia mortales sumus, tum quia cito ad fastum extollimur.
-          
-        </p>
+          <ref type="source"><choice>
+              <abbr>Chrysostomi.</abbr>
+              <expan/>
+            </choice></ref> Illud certo persuasi tenere debemus, nobis utiliter omnia a Deo
+          administrari, modum autem non esse quaerendum quo id fiat. Nec si ignoremus, aegre ferre
+          aut tristari debemus: nec enim fieri potest, ut haec sciamus, nec scire quicquam prodest,
+          tum quia mortales sumus, tum quia cito ad fastum extollimur. </p>
         
         
         <p xml:id="EP_c18_p10" n="10">
@@ -6060,7 +6059,8 @@
       </p>
       
       
-      <p xml:id="EP_c18_p15" n="15">Ut aegrotum nihil iuvat mensa aureis praedita pedibus: sic nec stultum splendidafortuna.</p>
+      <p xml:id="EP_c18_p15" n="15">Ut aegrotum nihil iuvat mensa aureis praedita pedibus: sic nec
+          stultum splendida fortuna.</p>
       
       
       <p xml:id="EP_c18_p16" n="16">Aegrotis medicos, miseris amicos adesse convenit.</p>
@@ -6099,7 +6099,8 @@
       <p xml:id="EP_c18_p21" n="21">Agrotantis victus ratio, et insipientis prosperitas morosa est.</p>
       
       
-      <p xml:id="EP_c18_p22" n="22">Fortuna malo certaminum praefecto similis est, qui saepe nihil agentem coronadonat.</p>
+      <p xml:id="EP_c18_p22" n="22">Fortuna malo certaminum praefecto similis est, qui saepe nihil
+          agentem corona donat.</p>
       
       
         <p xml:id="EP_c18_p23" n="23">Fortuna sagittarii more collimat, interdum in nos iaculans, tanquam in scopum quendam, interdum in ea quae nobis adhaerent.</p>
@@ -6128,7 +6129,8 @@
       </p>
       
       
-      <p xml:id="EP_c18_p27" n="27">Et bonus gubernator nonnunquam naufragium facit, et vir bonus in calamitatesincidit.</p>
+      <p xml:id="EP_c18_p27" n="27">Et bonus gubernator nonnunquam naufragium facit, et vir bonus in
+          calamitates incidit.</p>
       
       
       <p xml:id="EP_c18_p28" n="28">
@@ -6144,7 +6146,8 @@
       <p xml:id="EP_c18_p29" n="29">Incontinentes in morbis, et insipientes in prosperitatibus, curatu difficiles sunt.</p>
       
       
-      <p xml:id="EP_c18_p30" n="30">Idem interrogatus quid dolore afficeret bonos: Prosperitas, inquit, malorum.</p>
+      <p xml:id="EP_c18_p30" n="30">Idem interrogatus quid dolore afficeret bonos: "Prosperitas",
+          inquit, "malorum".</p>
       
       
       <p xml:id="EP_c18_p31" n="31">
