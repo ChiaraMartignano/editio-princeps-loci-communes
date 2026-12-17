@@ -6935,13 +6935,11 @@
     
       <!--pb n="218" xml:id="p218" facs="218.jpg"/-->
         <p xml:id="EP_c20_p28" n="28">
-          
-          
-          <ref type="source"><choice><abbr>Lycurgi.</abbr><expan/></choice></ref>
-          
-          Hic quaerenti cuidam, cur Lacedaemonii breviloquentia uterentur: Quia, inquit, taciturnitati proxima est.
-          
-        </p>
+          <ref type="source"><choice>
+              <abbr>Lycurgi.</abbr>
+              <expan/>
+            </choice></ref> Hic quaerenti cuidam, cur Lacedaemonii breviloquentia uterentur: "Quia",
+          inquit, "taciturnitati proxima est". </p>
       
       
       <p xml:id="EP_c20_p29" n="29">
@@ -6955,13 +6953,11 @@
       
       
         <p xml:id="EP_c20_p30" n="30">
-          
-          
-          <ref type="source"><choice><abbr>Democriti.</abbr><expan/></choice></ref>
-          
-          Cum animadvertisset quendam multa imperite disputantem: Hic, inquit, non dicendi peritus mihi videtur, sed omnino tacendi imperitus.
-          
-        </p>
+          <ref type="source"><choice>
+              <abbr>Democriti.</abbr>
+              <expan/>
+            </choice></ref> Cum animadvertisset quendam multa imperite disputantem: "Hic", inquit,
+          "non dicendi peritus mihi videtur, sed omnino tacendi imperitus". </p>
       
       
       <p xml:id="EP_c20_p31" n="31">
@@ -6988,13 +6984,11 @@
       
       
       <p xml:id="EP_c20_p34" n="34">
-        
-        
-        <ref type="source"><choice><abbr>Demosthenis.</abbr><expan/></choice></ref>
-        
-        Cum quidam ei obiiceret, quod os male olens haberet: Multa, inquit, in eo arcanacomputruerunt.
-      
-      </p>
+          <ref type="source"><choice>
+              <abbr>Demosthenis.</abbr>
+              <expan/>
+            </choice></ref> Cum quidam ei obiiceret, quod os male olens haberet: "Multa", inquit, in
+          eo "arcana computruerunt". </p>
       
       
       </div>
@@ -7010,7 +7004,7 @@
             
             <ref type="source"><choice><abbr>Lucae. 10.</abbr><expan>Evangelium secundum Lucam, caput X.</expan></choice></ref>
             
-            Martha Martha angeris, et in multarum rerum perturbatione versaris: sed uno est opus. Maria bonam partem elegit, quae non auferetur ab ea.
+            Martha Martha angeris, et in multarum rerum perturbatione versaris: sed uno est opus. Maria bonam partem elegit, quae non auferetur ab ea<!-- Qui sarebbe discorso diretto nella fonte -->.
             
           </p>
           
@@ -7036,23 +7030,20 @@
       
       
       <p xml:id="EP_c21_p4" n="4">
-        
-        
-        <ref type="source"><choice><abbr>Sirach 11.</abbr><expan/></choice></ref>
-        
-        Fili, fac tuae actiones ne sint multorum negotiorum: Si enim multiplicaris, non erisinnocens.
-      
-      </p>
+          <ref type="source"><choice>
+              <abbr>Sirach 11.</abbr>
+              <expan/>
+            </choice></ref> Fili, fac tuae actiones ne sint multorum negotiorum: si enim
+          multiplicaris, non eris innocens. </p>
       
       
           <p xml:id="EP_c21_p5" n="5">
-            
-            
-            <ref type="source"><choice><abbr>S. Basilii.</abbr><expan/></choice></ref>
-            
-            Ut enim animantes facilius cicurantur, si demulceas: sic cupiditates, irae, metus, dolores, et reliqua animi venenata mala silentio consopita, nec perpetua efferata irritatione, ui rationis facilius expugnantur.
-            
-          </p>
+          <ref type="source"><choice>
+              <abbr>S. Basilii.</abbr>
+              <expan/>
+            </choice></ref> Ut enim animantes facilius cicurantur, si demulceas: sic cupiditates,
+          irae, metus, dolores, et reliqua animi venenata mala silentio consopita, nec perpetua
+          efferata irritatione, vi rationis facilius expugnantur. </p>
       
       
       <p xml:id="EP_c21_p6" n="6">
@@ -7137,13 +7128,11 @@
       
       
       <p xml:id="EP_c21_p16" n="16">
-        
-        
-        <ref type="source"><choice><abbr>Socrates.</abbr><expan/></choice></ref>
-        
-        Rogatus qui perturbatione vacantes vitam degerent: qui, inquit, nullius sibi culpaeconscii essent.
-      
-      </p>
+          <ref type="source"><choice>
+              <abbr>Socrates.</abbr>
+              <expan/>
+            </choice></ref> Rogatus qui perturbatione vacantes vitam degerent: "Qui", inquit,
+          "nullius sibi culpae conscii essent". </p>
       
       
       <p xml:id="EP_c21_p17" n="17">
@@ -7157,21 +7146,20 @@
       
       
       <p xml:id="EP_c21_p18" n="18">
-        
-        
-        <ref type="source"><choice><abbr>Ex Aristippi sententiis.</abbr><expan/></choice></ref>
-        
-        Quum quidam ei diceret, Propter te periit fundus: An non, inquit, melius est fundum propter me, quam propter fundum me periisse?
-      
-      </p>
+          <ref type="source"><choice>
+              <abbr>Ex Aristippi sententiis.</abbr>
+              <expan/>
+            </choice></ref> Quum quidam ei diceret, "Propter te periit fundus", "An non", inquit,
+          "melius est fundum propter me, quam propter fundum me periisse?".</p>
       
       
       <p xml:id="EP_c21_p19" n="19">
-        
-        
-        <ref type="source"><choice><abbr>Demosthenis.</abbr><expan/></choice></ref>
-        
-        Cum quidam ei obiiceret ut probrum, quod agrum negligeret, sibimetipsi inservi<!--pb n="219" xml:id="p219" facs="219.jpg"/-->ret: Eum, inquit, curo propter quem etiam agrum comparavi.</p>
+          <ref type="source"><choice>
+              <abbr>Demosthenis.</abbr>
+              <expan/>
+            </choice></ref> Cum quidam ei obiiceret ut probrum, quod agrum negligeret, sibimetipsi
+          inservi<!--pb n="219" xml:id="p219" facs="219.jpg"/-->ret: "Eum", inquit, "curo propter
+          quem etiam agrum comparavi".</p>
       
       
           <p xml:id="EP_c21_p20" n="20">
