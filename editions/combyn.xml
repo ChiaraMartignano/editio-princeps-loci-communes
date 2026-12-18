@@ -7348,19 +7348,18 @@
         
     
       <!--pb n="220" xml:id="p220" facs="220.jpg"/-->
-        <p xml:id="EP_c22_p22" n="22">Cum quidam deprehendisset quendam lapides ipsius furantem: et deprehensus diceret se nescisse ad illum eos lapides pertinere: Atqui, inquit, sciebas tuos non esse.</p>
+        <p xml:id="EP_c22_p22" n="22">Cum quidam deprehendisset quendam lapides ipsius furantem: et
+          deprehensus diceret se nescisse ad illum eos lapides pertinere: "Atqui", inquit, "sciebas
+          tuos non esse".</p>
         
       
       <p xml:id="EP_c22_p23" n="23">
-        
-        
-        <ref type="source"><choice><abbr>Menandri.</abbr><expan/></choice></ref>
-        
-        Avaritia malum dat saepe hominibus magnum:
-        <!--lb/-->Qui enim volunt vicinorum bona addere suis, victi saepe
-        <!--lb/-->Et excidentes spe, sua adiungunt alienis.
-      
-      </p>
+          <ref type="source"><choice>
+              <abbr>Menandri.</abbr>
+              <expan/>
+            </choice></ref> Avaritia malum dat saepe hominibus magnum: <!--lb/-->qui enim volunt
+          vicinorum bona addere suis, victi saepe <!--lb/-->et excidentes spe, sua adiungunt
+          alienis. </p>
       
       
       <p xml:id="EP_c22_p24" n="24">
@@ -7377,28 +7376,20 @@
       
       
       <p xml:id="EP_c22_p26" n="26">
-        
-        
-        <ref type="source"><choice><abbr>Philemonis.</abbr><expan/></choice></ref>
-        
-        Si quae habemus, iis ne utimur quidem,
-        <!--lb/-->Et quae non habemus, ea quaerimus:
-        <!--lb/-->His per fortunam, illis autem per nosmetipsos privabimur.
-      
-      </p>
+          <ref type="source"><choice>
+              <abbr>Philemonis.</abbr>
+              <expan/>
+            </choice></ref> Si quae habemus, iis ne utimur quidem, <!--lb/-->et quae non habemus, ea
+          quaerimus: <!--lb/-->his per fortunam, illis autem per nosmetipsos privabimur. </p>
       
       
       <p xml:id="EP_c22_p27" n="27">
-        
-        
-        <ref type="source"><choice><abbr>Euripidis.</abbr><expan/></choice></ref>
-        
-        Si quis beatus possidens magnas opes,
-        <!--lb/-->Bonis tamen non audeat frui suis:
-        <!--lb/-->Hunc iure felicem vocare non licet.
-        <!--lb/-->At iure custodem beatum dixeris.
-      
-      </p>
+          <ref type="source"><choice>
+              <abbr>Euripidis.</abbr>
+              <expan/>
+            </choice></ref> Si quis beatus possidens magnas opes, <!--lb/-->bonis tamen non audeat
+          frui suis: <!--lb/-->hunc iure felicem vocare non licet. <!--lb/-->At iure custodem beatum
+          dixeris. </p>
       
       
       </div>
@@ -7419,33 +7410,29 @@
       
       
       <p xml:id="EP_c23_p2" n="2">
-        
-        
-        <ref type="source"><choice><abbr>Coloss. 3.</abbr><expan/></choice></ref>
-        
-        Filii obedite parentibus vestris in rebus omnibus, quod hoc sit domino gratum, et acceptum.
-      
-      </p>
+          <ref type="source"><choice>
+              <abbr>Coloss. 3.</abbr>
+              <expan/>
+            </choice></ref> Filii obedite parentibus vestris in rebus omnibus, quod hoc sit Domino
+          gratum, et acceptum. </p>
       
       
           <p xml:id="EP_c23_p3" n="3">
-            
-            
-            <ref type="source"><choice><abbr>Proverb. 28.</abbr><expan/></choice></ref>
-            
-            Fili, subvenito patri in senectute ipsius, et si defecerit intelligentia, veniam dato, nec contemnito eum quoad eius potes: beneficentia enim erga patrem in oblivionem non veniet: et ut serenitas glaciem liquat, sic dissoluentur tua peccata.
-            
-          </p>
+          <ref type="source"><choice>
+              <abbr>Proverb. 28.</abbr>
+              <expan/>
+            </choice></ref> Fili, subvenito patri in senectute ipsius, et si defecerit
+          intelligentia, veniam dato, nec contemnito eum quoad eius potes: beneficentia enim erga
+          patrem in oblivionem non veniet, et ut serenitas glaciem liquat, sic dissolventur tua
+          peccata. </p>
           
           
           <p xml:id="EP_c23_p4" n="4">
-            
-            
-            <ref type="source"><choice><abbr>Sirach 3.</abbr><expan/></choice></ref>
-            
-            Ex animo patrem honorato, et dolorum matris ne obliuiscitor: recordare te ex illis natum esse: et quid tantum illis reddas, quantum illi donarunt?
-            
-          </p>
+          <ref type="source"><choice>
+              <abbr>Sirach 3.</abbr>
+              <expan/>
+            </choice></ref> Ex animo patrem honorato, et dolorum matris ne obliviscitor: recordare
+          te ex illis natum esse, et quid tantum illis reddas, quantum illi donarunt? </p>
       
       
       <p xml:id="EP_c23_p5" n="5">
@@ -7469,13 +7456,11 @@
           
           
           <p xml:id="EP_c23_p7" n="7">
-            
-            
-            <ref type="source"><choice><abbr>Chrysostomi.</abbr><expan/></choice></ref>
-            
-            Tanquam servus parentibus tuis inservito: quid enim tantum illis reddas, quantum ab illis accepisti? non enim licet illos vicissim procreare.
-            
-          </p>
+          <ref type="source"><choice>
+              <abbr>Chrysostomi.</abbr>
+              <expan/>
+            </choice></ref> Tanquam servus parentibus tuis inservito: quid enim tantum illis reddas,
+          quantum ab illis accepisti? Non enim licet illos vicissim procreare. </p>
           
           
           <p xml:id="EP_c23_p8" n="8">Qui liberorum modestiam et temperantiam negligunt patres, liberorum sunt interfectores: atque hoc graviores et acerbiores, quod haec sit animi perditio et mors.</p>
@@ -7495,7 +7480,9 @@
           ratio cogit, ibi Deus honoretur, ipsiusque amor naturalem amorem parentum vincat.</p>
           
           
-          <p xml:id="EP_c23_p11" n="11">Deum nemo digne potest honorare, sed iuste tantum: quando ne parentibus quidem parem possumus referre gratiam: fieri enim non potest, ut illos vicissim generemus.</p>
+          <p xml:id="EP_c23_p11" n="11">Deum nemo digne potest honorare, sed iuste tantum: quando ne
+          parentibus quidem parem possumus referre gratiam, fieri enim non potest, ut illos vicissim
+          generemus.</p>
           
       
       <p xml:id="EP_c23_p12" n="12">
@@ -7519,16 +7506,17 @@
       
       
           <p xml:id="EP_c23_p14" n="14">
-            
-            
-            <ref type="source"><choice><abbr>Alexandri.</abbr><expan/></choice></ref>
-            
-            Alexander rex utrum magis desyderaret rogatus, patrem ne Philippum, aut Aristotelem: Praeceptorem, respondit: illum enim sibi vitae, hunc autem rectae vitae authorem fuisse.
-            
-          </p>
+          <ref type="source"><choice>
+              <abbr>Alexandri.</abbr>
+              <expan/>
+            </choice></ref> Alexander rex utrum magis desyderaret rogatus, patrem ne Philippum, aut
+          Aristotelem: "Praeceptorem", respondit, "illum enim sibi vitae, hunc autem rectae vitae
+          authorem fuisse". </p>
           
           
-          <p xml:id="EP_c23_p15" n="15">Idem cum mater Olympias ipsi grave quiddam imperare videretur: Omater, inquit, quam gravem pro novem mensium inhabitatione mercedem poscis?</p>
+          <p xml:id="EP_c23_p15" n="15">Idem cum mater Olympias ipsi grave quiddam imperare
+          videretur: "O mater", "inquit, quam gravem pro novem mensium inhabitatione mercedem
+          poscis?".</p>
           
     
       <!--pb n="221" xml:id="p221" facs="221.jpg"/-->
